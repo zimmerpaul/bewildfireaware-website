@@ -1,6 +1,6 @@
 {
-  "overview": "**Fire danger is Low today across the Montrose (High Elevation) area, with gusty winds today the only real watchout flag amid otherwise damp, cool fuels.**\n- Danger stays Low straight through December 4, with ERC and BI percentiles easing slightly over the week.\n- Today's wind (23 mph ENE) is the lone threshold exceeded (1 of 7 watchouts), matching NWS forecasts of west-northwest gusts up to 50 mph and a 50% chance of snow showers before clearing tonight to a low near 12°F.\n- No Red Flag Warning or other NWS alerts are active for this area.\nMontrose County lifted Stage 1 restrictions Sept. 16, and currently has no county fire restrictions in effect, and this holds across the area's other counties as well.\n- Wildfire activity across Colorado is quiet today, with no active fires threatening communities and the Gold Mountain Fire north of Ouray now fully contained.\n- The sit-report's only uncontained large fire, Foot Creek, is in Wyoming and not relevant to this area.",
-  "lead": "Fire danger is Low today across the Montrose (High Elevation) area, with gusty winds today the only real watchout flag amid otherwise damp, cool fuels.",
+  "overview": "**Fire danger is Low today, with cold temperatures and high fuel moisture keeping the whole week calm despite dry, sunny conditions.**\n- Danger stays Low straight through Dec. 5, with ERC and BI percentiles easing slightly as the week goes on.\n- Light NNE-to-NE winds (6–10 mph) and sub-freezing overnight lows are limiting fire spread; no Red Flag Warning is in effect.\n- 0 of 7 local watchout thresholds are met today, and none are expected to trip this week.\n- No active fire restrictions are reported for Gunnison, Montrose, Ouray, Delta, San Miguel, or neighboring counties; standard year-round BLM/Forest Service rules apply.\nThe Gold Mountain Fire, which burned 39,747 acres north of Ouray, reached 100% containment on November 24, with area closures now being lifted.\n- No other uncontained wildfires are reported in or near this area; the nearest active NICC-listed incident (Foot Creek, Wyoming) is outside the region.",
+  "lead": "Fire danger is Low today, with cold temperatures and high fuel moisture keeping the whole week calm despite dry, sunny conditions.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,13 +15,9 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
-      "name": "Colorado Fire Restrictions Are Changing Just in Time for Fall",
-      "url": "https://mix1043fm.com/ixp/507/p/colorado-fire-restrictions-eased-mesa-county/"
-    },
-    {
-      "name": "Colorado Fires Map",
-      "url": "https://fires.cornea.is/state/colorado"
+      "name": "Grand Mesa, Uncompahgre and Gunnison National Forests",
+      "url": "https://www.fs.usda.gov/r02/gmug/newsroom/releases/gold-mountain-fire-reaches-100-containment"
     }
   ],
-  "generated": "Saturday, November 28"
+  "generated": "Sunday, November 29"
 }
