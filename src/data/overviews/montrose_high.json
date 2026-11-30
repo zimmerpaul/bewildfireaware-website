@@ -1,6 +1,6 @@
 {
-  "overview": "**Fire danger is Low today, with cold temperatures and high fuel moisture keeping the whole week calm despite dry, sunny conditions.**\n- Danger stays Low straight through Dec. 5, with ERC and BI percentiles easing slightly as the week goes on.\n- Light NNE-to-NE winds (6–10 mph) and sub-freezing overnight lows are limiting fire spread; no Red Flag Warning is in effect.\n- 0 of 7 local watchout thresholds are met today, and none are expected to trip this week.\n- No active fire restrictions are reported for Gunnison, Montrose, Ouray, Delta, San Miguel, or neighboring counties; standard year-round BLM/Forest Service rules apply.\nThe Gold Mountain Fire, which burned 39,747 acres north of Ouray, reached 100% containment on November 24, with area closures now being lifted.\n- No other uncontained wildfires are reported in or near this area; the nearest active NICC-listed incident (Foot Creek, Wyoming) is outside the region.",
-  "lead": "Fire danger is Low today, with cold temperatures and high fuel moisture keeping the whole week calm despite dry, sunny conditions.",
+  "overview": "**Fire danger for the Montrose (High Elevation) area is Low today, kept down by cool temperatures, high humidity, and damp fuels.**\n- The 7-day outlook holds Low through Dec 6, with ERC/BI percentiles easing from the mid-40s today into the low-30s by midweek as 1000-hr fuels stay near 20-21%.\n- A cooling, more humid pattern dominates: highs sliding from near 45°F today into the low-30s by Thursday, with relative humidity climbing toward 85-92% and light rain/snow chances Tuesday-Wednesday.\n- 0 of 7 local watchout thresholds are met, and no Red Flag Warnings are posted for the area.\n- No county or national forest fire restrictions are currently reported for Montrose, Gunnison, San Miguel, Delta, or Ouray counties per the latest regional postings.\n- No active wildfires are burning in or near this area; the only uncontained large fire in today's national sit report is in Wyoming, far outside these counties.",
+  "lead": "Fire danger for the Montrose (High Elevation) area is Low today, kept down by cool temperatures, high humidity, and damp fuels.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,9 +15,21 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
-      "name": "Grand Mesa, Uncompahgre and Gunnison National Forests",
-      "url": "https://www.fs.usda.gov/r02/gmug/newsroom/releases/gold-mountain-fire-reaches-100-containment"
+      "name": "Montrose County enters Stage 1 fire restrictions",
+      "url": "https://www.montrosepress.com/free_access/montrose-county-enters-stage-1-fire-restrictions/article_c460c44e-dd1f-42d0-899f-97775ad49957.html"
+    },
+    {
+      "name": "Montrose County, more federal lands enter Stage 1 fire restrictions",
+      "url": "https://www.montrosepress.com/free_access/montrose-county-more-federal-lands-enter-stage-1-fire-restrictions/article_c460c44e-dd1f-42d0-899f-97775ad49957.html"
+    },
+    {
+      "name": "News Flash • Montrose County",
+      "url": "https://montrosecounty.net/m/newsflash?cat=9%2C1"
+    },
+    {
+      "name": "Montrose County - West Slope Fire Info",
+      "url": "https://westslopefireinfo.com/montrose-county/"
     }
   ],
-  "generated": "Sunday, November 29"
+  "generated": "Monday, November 30"
 }

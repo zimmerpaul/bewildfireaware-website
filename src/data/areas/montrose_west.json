@@ -2,10 +2,10 @@
   "slug": "montrose_west",
   "name": "Montrose (West)",
   "dispatchTitle": "Montrose Interagency Dispatch Area",
-  "dateLabel": "Sunday, November 29",
+  "dateLabel": "Monday, November 30",
   "areaTitle": "Montrose - West",
   "danger": "Low",
-  "lastUpdated": "11/29/2026 03:11",
+  "lastUpdated": "11/30/2026 03:11",
   "restrictions": {
     "text": "Fire restrictions in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -13,25 +13,25 @@
   "observations": [
     {
       "label": "ERC %",
-      "value": "25%",
+      "value": "27%",
       "limit": "> 90%",
       "triggered": false
     },
     {
       "label": "BI %",
-      "value": "23%",
+      "value": "29%",
       "limit": "> 90%",
       "triggered": false
     },
     {
       "label": "Winds",
-      "value": "8",
+      "value": "10",
       "limit": "> 15",
       "triggered": false
     },
     {
       "label": "Wind Dir",
-      "value": "NNE"
+      "value": "ENE"
     },
     {
       "label": "24hr Rain",
@@ -39,13 +39,13 @@
     },
     {
       "label": "Max Temp",
-      "value": "49",
+      "value": "52",
       "limit": "> 85",
       "triggered": false
     },
     {
       "label": "Min Rh",
-      "value": "38",
+      "value": "37",
       "limit": "< 20",
       "triggered": false
     },
@@ -57,7 +57,7 @@
     },
     {
       "label": "Max Rh",
-      "value": "88",
+      "value": "68",
       "limit": "< 55",
       "triggered": false
     }
@@ -66,13 +66,13 @@
   "forecast": {
     "title": "West FDRA Extended Forecast",
     "dates": [
-      "29-Nov",
       "30-Nov",
       "1-Dec",
       "2-Dec",
       "3-Dec",
       "4-Dec",
-      "5-Dec"
+      "5-Dec",
+      "6-Dec"
     ],
     "rows": [
       {
@@ -90,13 +90,13 @@
       {
         "label": "ERC-Y Percentile",
         "values": [
-          "25%",
+          "27%",
           "27%",
           "25%",
-          "22%",
-          "17%",
           "15%",
-          "12%"
+          "16%",
+          "14%",
+          "8%"
         ],
         "hits": [
           false,
@@ -111,13 +111,13 @@
       {
         "label": "BI-Y Percentile",
         "values": [
-          "23%",
-          "27%",
+          "29%",
           "39%",
           "29%",
-          "14%",
           "9%",
-          "9%"
+          "14%",
+          "15%",
+          "7%"
         ],
         "hits": [
           false,
@@ -132,13 +132,13 @@
       {
         "label": "Temperature",
         "values": [
-          "49",
           "52",
-          "52",
-          "43",
-          "43",
-          "43",
-          "43"
+          "53",
+          "46",
+          "44",
+          "45",
+          "42",
+          "41"
         ],
         "hits": [
           false,
@@ -153,13 +153,13 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "38",
-          "41",
-          "48",
-          "69",
-          "73",
-          "69",
-          "65"
+          "37",
+          "42",
+          "57",
+          "76",
+          "71",
+          "78",
+          "69"
         ],
         "hits": [
           false,
@@ -174,13 +174,13 @@
       {
         "label": "Winds",
         "values": [
-          "8",
-          "9",
-          "15",
+          "10",
           "14",
+          "12",
           "5",
-          "6",
-          "9"
+          "5",
+          "11",
+          "6"
         ],
         "hits": [
           false,
@@ -195,13 +195,13 @@
       {
         "label": "Wind Direction",
         "values": [
-          "NNE",
-          "NNE",
+          "ENE",
           "NE",
           "ENE",
           "NE",
-          "NE",
-          "ENE"
+          "ENE",
+          "E",
+          "NE"
         ]
       },
       {
@@ -209,11 +209,11 @@
         "values": [
           "0.00",
           "0.00",
-          "0.00",
-          "0.05",
+          "0.08",
+          "0.02",
           "0.01",
-          "0.00",
-          "0.06"
+          "0.18",
+          "0.01"
         ]
       },
       {
@@ -240,12 +240,12 @@
       {
         "label": "Max Relative Humidity",
         "values": [
-          "88",
-          "74",
+          "68",
           "75",
-          "97",
-          "97",
-          "92",
+          "93",
+          "96",
+          "96",
+          "93",
           "93"
         ],
         "hits": [
@@ -261,25 +261,25 @@
       {
         "label": "ERC-Y (Actual Number 1-81)",
         "values": [
-          "29",
-          "29",
-          "29",
-          "26",
+          "30",
+          "30",
+          "28",
+          "20",
           "22",
           "20",
-          "18"
+          "14"
         ]
       },
       {
         "label": "BI-Y  (Actual Number 1-66)",
         "values": [
-          "18",
-          "21",
-          "24",
           "22",
+          "25",
+          "22",
+          "7",
           "13",
-          "8",
-          "7"
+          "14",
+          "0"
         ]
       }
     ]
@@ -3086,36 +3086,40 @@
         [
           331,
           29
+        ],
+        [
+          332,
+          27
         ]
       ],
       "forecasted": [
         [
-          331,
-          29
-        ],
-        [
           332,
-          29
+          30
         ],
         [
           333,
-          29
+          30
         ],
         [
           334,
-          26
+          28
         ],
         [
           335,
-          22
-        ],
-        [
-          336,
           20
         ],
         [
+          336,
+          22
+        ],
+        [
           337,
-          18
+          20
+        ],
+        [
+          338,
+          14
         ]
       ]
     },
