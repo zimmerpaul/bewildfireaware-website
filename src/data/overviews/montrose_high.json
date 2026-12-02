@@ -1,6 +1,6 @@
 {
-  "overview": "**Fire danger for the Montrose (High Elevation) area is Low today, kept down by cool temperatures, high humidity, and damp fuels.**\n- The 7-day outlook holds Low through Dec 6, with ERC/BI percentiles easing from the mid-40s today into the low-30s by midweek as 1000-hr fuels stay near 20-21%.\n- A cooling, more humid pattern dominates: highs sliding from near 45°F today into the low-30s by Thursday, with relative humidity climbing toward 85-92% and light rain/snow chances Tuesday-Wednesday.\n- 0 of 7 local watchout thresholds are met, and no Red Flag Warnings are posted for the area.\n- No county or national forest fire restrictions are currently reported for Montrose, Gunnison, San Miguel, Delta, or Ouray counties per the latest regional postings.\n- No active wildfires are burning in or near this area; the only uncontained large fire in today's national sit report is in Wyoming, far outside these counties.",
-  "lead": "Fire danger for the Montrose (High Elevation) area is Low today, kept down by cool temperatures, high humidity, and damp fuels.",
+  "overview": "**Fire danger is Low today, held down by snow-laden, cool air moving in behind an East Northeast flow.**\n- Danger stays Low all week, with ERC dropping from 44% to 33% as moisture arrives mid-week.\n- Wednesday brings a 90% chance of rain/snow showers and a high near 45°, followed by colder, breezy conditions Wednesday night (gusts to 25 mph).\n- No watchout thresholds are active (0 of 7 met) and no Red Flag Warning or alerts are posted for the area.\n- Stage 1 fire restrictions remain in effect for BLM Uncompahgre Field Office lands in Montrose, Delta, Mesa, Gunnison, Ouray and San Miguel counties, through Dec. 31, 2026 or until rescinded.\n- BLM's Gunnison Field Office lifted its Stage 1 restrictions back in September; only standard year-round rules apply there now.\n- No active wildfires are reported in or near this area's counties; the national sit report's lone uncontained fire is in Wyoming, well outside the region.",
+  "lead": "Fire danger is Low today, held down by snow-laden, cool air moving in behind an East Northeast flow.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,21 +15,13 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
-      "name": "Montrose County enters Stage 1 fire restrictions",
-      "url": "https://www.montrosepress.com/free_access/montrose-county-enters-stage-1-fire-restrictions/article_c460c44e-dd1f-42d0-899f-97775ad49957.html"
+      "name": "Southwest District Fire Restrictions",
+      "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district"
     },
     {
-      "name": "Montrose County, more federal lands enter Stage 1 fire restrictions",
-      "url": "https://www.montrosepress.com/free_access/montrose-county-more-federal-lands-enter-stage-1-fire-restrictions/article_c460c44e-dd1f-42d0-899f-97775ad49957.html"
-    },
-    {
-      "name": "News Flash • Montrose County",
-      "url": "https://montrosecounty.net/m/newsflash?cat=9%2C1"
-    },
-    {
-      "name": "Montrose County - West Slope Fire Info",
-      "url": "https://westslopefireinfo.com/montrose-county/"
+      "name": "Programs: Public Safety and Fire: Fire and Aviation: Regional Information: Colorado: Fire Restrictions",
+      "url": "https://www.blm.gov/programs/fire/regional-info/colorado/fire-restrictions"
     }
   ],
-  "generated": "Monday, November 30"
+  "generated": "Tuesday, December 01"
 }
