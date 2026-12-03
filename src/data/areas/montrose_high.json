@@ -2,10 +2,10 @@
   "slug": "montrose_high",
   "name": "Montrose (High Elevation)",
   "dispatchTitle": "Montrose Interagency Dispatch Area",
-  "dateLabel": "Tuesday, December 01",
+  "dateLabel": "Thursday, December 03",
   "areaTitle": "Montrose - High Elevation",
   "danger": "Low",
-  "lastUpdated": "12/1/2026 03:11",
+  "lastUpdated": "12/3/2026 03:11",
   "restrictions": {
     "text": "Fire restrictions in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -13,51 +13,51 @@
   "observations": [
     {
       "label": "ERC %",
-      "value": "44%",
+      "value": "31%",
       "limit": "> 90%",
       "triggered": false
     },
     {
       "label": "BI %",
-      "value": "47%",
+      "value": "36%",
       "limit": "> 90%",
       "triggered": false
     },
     {
       "label": "Winds",
-      "value": "8",
+      "value": "12",
       "limit": "> 15",
       "triggered": false
     },
     {
       "label": "Wind Dir",
-      "value": "NNE"
+      "value": "ENE"
     },
     {
       "label": "24hr Rain",
-      "value": "0.00"
+      "value": "0.12"
     },
     {
       "label": "Max Temp",
-      "value": "42",
+      "value": "34",
       "limit": "> 86",
       "triggered": false
     },
     {
       "label": "Min Rh",
-      "value": "38",
+      "value": "70",
       "limit": "< 25",
       "triggered": false
     },
     {
       "label": "1000hr Fuels",
-      "value": "20",
+      "value": "21",
       "limit": "< 12",
       "triggered": false
     },
     {
       "label": "Max Rh",
-      "value": "80",
+      "value": "96",
       "limit": "< 55",
       "triggered": false
     }
@@ -66,13 +66,13 @@
   "forecast": {
     "title": "High Elevation FDRA Extended Forecast",
     "dates": [
-      "1-Dec",
-      "2-Dec",
       "3-Dec",
       "4-Dec",
       "5-Dec",
       "6-Dec",
-      "7-Dec"
+      "7-Dec",
+      "8-Dec",
+      "9-Dec"
     ],
     "rows": [
       {
@@ -90,13 +90,13 @@
       {
         "label": "ERC-Y Percentile",
         "values": [
-          "44%",
-          "44%",
-          "36%",
-          "33%",
-          "33%",
-          "33%",
-          "33%"
+          "31%",
+          "31%",
+          "31%",
+          "31%",
+          "29%",
+          "29%",
+          "29%"
         ],
         "hits": [
           false,
@@ -111,8 +111,8 @@
       {
         "label": "BI-Y Percentile",
         "values": [
-          "47%",
-          "45%",
+          "36%",
+          "36%",
           "36%",
           "36%",
           "36%",
@@ -132,13 +132,13 @@
       {
         "label": "Temperature",
         "values": [
-          "42",
-          "40",
-          "36",
           "34",
-          "33",
+          "35",
           "28",
-          "27"
+          "21",
+          "23",
+          "22",
+          "23"
         ],
         "hits": [
           false,
@@ -153,13 +153,13 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "38",
-          "55",
-          "64",
-          "59",
+          "70",
           "66",
-          "58",
-          "54"
+          "65",
+          "65",
+          "54",
+          "55",
+          "49"
         ],
         "hits": [
           false,
@@ -174,13 +174,13 @@
       {
         "label": "Winds",
         "values": [
+          "12",
           "8",
-          "7",
-          "6",
-          "6",
-          "7",
-          "6",
-          "4"
+          "11",
+          "11",
+          "3",
+          "4",
+          "7"
         ],
         "hits": [
           false,
@@ -195,37 +195,37 @@
       {
         "label": "Wind Direction",
         "values": [
+          "ENE",
+          "NE",
+          "ENE",
+          "ENE",
           "NNE",
-          "ENE",
-          "ENE",
-          "ENE",
-          "ENE",
-          "ENE",
-          "NE"
+          "NNE",
+          "NNE"
         ]
       },
       {
         "label": "Precipitation 24hr rain",
         "values": [
+          "0.12",
           "0.00",
-          "0.14",
-          "0.15",
+          "0.07",
+          "0.02",
           "0.00",
-          "0.11",
-          "0.03",
+          "0.00",
           "0.00"
         ]
       },
       {
         "label": "1000hr Fuels",
         "values": [
-          "20",
-          "20",
           "21",
           "21",
           "21",
           "21",
-          "21"
+          "22",
+          "22",
+          "22"
         ],
         "hits": [
           false,
@@ -240,13 +240,13 @@
       {
         "label": "Max Rh",
         "values": [
-          "80",
-          "82",
+          "96",
+          "94",
           "93",
-          "81",
-          "82",
-          "87",
-          "82"
+          "90",
+          "78",
+          "73",
+          "72"
         ],
         "hits": [
           false,
@@ -261,20 +261,20 @@
       {
         "label": "ERC-Y (Actual Number 1-66)",
         "values": [
-          "12.7",
-          "13",
-          "6",
-          "5",
-          "5",
+          "3.8",
           "4",
-          "4"
+          "3",
+          "3",
+          "3",
+          "3",
+          "2"
         ]
       },
       {
         "label": "BI-Y  (Actual Number 1-52)",
         "values": [
-          "11",
-          "11",
+          "0",
+          "0",
           "0",
           "0",
           "0",
@@ -3150,37 +3150,45 @@
         ],
         [
           333,
-          10
+          5
+        ],
+        [
+          334,
+          4
+        ],
+        [
+          335,
+          4
         ]
       ],
       "forecasted": [
         [
-          334,
-          13
-        ],
-        [
-          335,
-          13
-        ],
-        [
           336,
-          6
+          4
         ],
         [
           337,
-          5
+          4
         ],
         [
           338,
-          5
+          3
         ],
         [
           339,
-          4
+          3
         ],
         [
           340,
-          4
+          3
+        ],
+        [
+          341,
+          3
+        ],
+        [
+          342,
+          2
         ]
       ]
     },
