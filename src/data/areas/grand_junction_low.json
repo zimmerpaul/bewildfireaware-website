@@ -2,10 +2,10 @@
   "slug": "grand_junction_low",
   "name": "Grand Junction (Low)",
   "dispatchTitle": "Grand Junction Interagency Dispatch Area",
-  "dateLabel": "Thursday, December 03",
+  "dateLabel": "Friday, December 04",
   "areaTitle": "Grand Junction - Low Elevation",
   "danger": "Low",
-  "lastUpdated": "12/3/2026 02:39",
+  "lastUpdated": "12/4/2026 02:39",
   "restrictions": {
     "text": "Fire restrictions may be in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -13,51 +13,51 @@
   "observations": [
     {
       "label": "ERC %",
-      "value": "23%",
+      "value": "26%",
       "limit": "> 86%",
       "triggered": false
     },
     {
       "label": "BI %",
-      "value": "23%",
+      "value": "30%",
       "limit": "> 90%",
       "triggered": false
     },
     {
       "label": "Winds",
-      "value": "5",
+      "value": "11",
       "limit": "> 10",
-      "triggered": false
+      "triggered": true
     },
     {
       "label": "Wind Dir",
-      "value": "NE"
+      "value": "ENE"
     },
     {
       "label": "24hr Rain",
-      "value": "0.04"
+      "value": "0.12"
     },
     {
       "label": "Max Temp",
-      "value": "43",
+      "value": "44",
       "limit": "> 85",
       "triggered": false
     },
     {
       "label": "Min Rh",
-      "value": "70",
+      "value": "67",
       "limit": "< 15",
       "triggered": false
     },
     {
       "label": "1000hr Fuels",
-      "value": "19",
+      "value": "20",
       "limit": "< 12",
       "triggered": false
     },
     {
       "label": "Max Rh",
-      "value": "97",
+      "value": "96",
       "limit": "< 45",
       "triggered": false
     }
@@ -66,13 +66,13 @@
   "forecast": {
     "title": "Low Elevation FDRA Extended Forecast",
     "dates": [
-      "3-Dec",
       "4-Dec",
       "5-Dec",
       "6-Dec",
       "7-Dec",
       "8-Dec",
-      "9-Dec"
+      "9-Dec",
+      "10-Dec"
     ],
     "rows": [
       {
@@ -90,8 +90,8 @@
       {
         "label": "ERC-X Percentile",
         "values": [
-          "23%",
-          "21%",
+          "26%",
+          "17%",
           "17%",
           "17%",
           "17%",
@@ -111,8 +111,8 @@
       {
         "label": "BI-X Percentile",
         "values": [
-          "23%",
-          "23%",
+          "30%",
+          "17%",
           "17%",
           "17%",
           "17%",
@@ -132,13 +132,13 @@
       {
         "label": "Temperature",
         "values": [
-          "43",
-          "42",
-          "34",
+          "44",
+          "35",
+          "33",
+          "30",
           "29",
-          "29",
-          "29",
-          "30"
+          "30",
+          "31"
         ],
         "hits": [
           false,
@@ -153,13 +153,13 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "70",
-          "76",
-          "78",
-          "69",
-          "61",
+          "67",
+          "68",
           "57",
-          "51"
+          "60",
+          "55",
+          "52",
+          "48"
         ],
         "hits": [
           false,
@@ -174,16 +174,16 @@
       {
         "label": "Winds",
         "values": [
+          "11",
+          "7",
+          "7",
           "5",
-          "9",
-          "8",
-          "10",
-          "4",
+          "7",
           "5",
           "5"
         ],
         "hits": [
-          false,
+          true,
           false,
           false,
           false,
@@ -195,21 +195,21 @@
       {
         "label": "Wind Direction",
         "values": [
+          "ENE",
+          "ENE",
           "NE",
-          "E",
-          "ENE",
-          "ENE",
           "NNE",
           "NNE",
-          "NNE"
+          "NNE",
+          "NE"
         ]
       },
       {
         "label": "Precipitation 24hr rain",
         "values": [
-          "0.04",
-          "0.14",
-          "0.11",
+          "0.12",
+          "0.02",
+          "0.00",
           "0.00",
           "0.00",
           "0.00",
@@ -219,13 +219,13 @@
       {
         "label": "1000hr Fuels",
         "values": [
+          "20",
           "19",
           "19",
           "19",
           "19",
-          "19",
-          "19",
-          "19"
+          "20",
+          "20"
         ],
         "hits": [
           false,
@@ -240,13 +240,13 @@
       {
         "label": "Max Rh",
         "values": [
-          "97",
-          "95",
           "96",
-          "87",
-          "81",
+          "88",
+          "89",
           "76",
-          "72"
+          "74",
+          "69",
+          "67"
         ],
         "hits": [
           false,
@@ -261,8 +261,8 @@
       {
         "label": "ERC-X (Actual Number 1-110)",
         "values": [
-          "17",
-          "13",
+          "24",
+          "0",
           "0",
           "0",
           "0",
@@ -273,8 +273,8 @@
       {
         "label": "BI-X  (Actual Number 1-352)",
         "values": [
-          "37",
-          "40",
+          "79",
+          "0",
           "0",
           "0",
           "0",
@@ -285,7 +285,7 @@
     ]
   },
   "watchout": {
-    "met": 0,
+    "met": 1,
     "total": 7,
     "isWatchout": false
   },

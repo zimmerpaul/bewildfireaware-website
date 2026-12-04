@@ -1,6 +1,6 @@
 {
-  "overview": "**Fire danger is Low today, held down by snow-laden, cool air moving in behind an East Northeast flow.**\n- Danger stays Low all week, with ERC dropping from 44% to 33% as moisture arrives mid-week.\n- Wednesday brings a 90% chance of rain/snow showers and a high near 45°, followed by colder, breezy conditions Wednesday night (gusts to 25 mph).\n- No watchout thresholds are active (0 of 7 met) and no Red Flag Warning or alerts are posted for the area.\n- Stage 1 fire restrictions remain in effect for BLM Uncompahgre Field Office lands in Montrose, Delta, Mesa, Gunnison, Ouray and San Miguel counties, through Dec. 31, 2026 or until rescinded.\n- BLM's Gunnison Field Office lifted its Stage 1 restrictions back in September; only standard year-round rules apply there now.\n- No active wildfires are reported in or near this area's counties; the national sit report's lone uncontained fire is in Wyoming, well outside the region.",
-  "lead": "Fire danger is Low today, held down by snow-laden, cool air moving in behind an East Northeast flow.",
+  "overview": "**Fire danger stays Low today across the Montrose (High Elevation) area, with damp fuels and an incoming winter system keeping risk minimal.**\n- The 7-day outlook holds Low every day through December 10, with ERC-Y easing from 33% to 29% as fuels stay moist.\n- Tonight's weather is the main story: snow showers after 9pm, 90% chance of precip, and 1–3 inches of new snow likely, with lows near 20.\n- 0 of 7 local watchout thresholds are met, and no Red Flag Warning is in effect.\n- No fire restrictions are currently active in this area — BLM Uncompahgre and Gunnison Field Office Stage 1 orders, along with the GMUG National Forest restriction, were all lifted in September 2026.\n- No wildfires are being reported in or near these 13 counties; the lone uncontained incident in today's national sit report (Foot Creek, Wyoming) is well outside this area.",
+  "lead": "Fire danger stays Low today across the Montrose (High Elevation) area, with damp fuels and an incoming winter system keeping risk minimal.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,13 +15,21 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
+      "name": "Blm",
+      "url": "https://www.blm.gov/sites/default/files/docs/2026-06/Fire%20Prevention%20Order%20UFO%20Stage%201_Draft_June_2026_signed.pdf"
+    },
+    {
       "name": "Southwest District Fire Restrictions",
       "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district"
     },
     {
-      "name": "Programs: Public Safety and Fire: Fire and Aviation: Regional Information: Colorado: Fire Restrictions",
-      "url": "https://www.blm.gov/programs/fire/regional-info/colorado/fire-restrictions"
+      "name": "Fire Prevention Order COS05-26-01Stage 1 Fire Restrictions -uncompahgre field office - West Slope Fire Info",
+      "url": "https://westslopefireinfo.com/blm/fire-prevention-order-cos05-26-01stage-1-fire-restrictions-uncompahgre-field-office/"
+    },
+    {
+      "name": "BLM Uncompahgre Field Office implements Stage 1 fire restrictions",
+      "url": "https://www.blm.gov/announcement/blm-uncompahgre-field-office-implements-stage-1-fire-restrictions"
     }
   ],
-  "generated": "Tuesday, December 01"
+  "generated": "Friday, December 04"
 }
