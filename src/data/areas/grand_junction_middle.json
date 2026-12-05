@@ -2,10 +2,10 @@
   "slug": "grand_junction_middle",
   "name": "Grand Junction (Middle)",
   "dispatchTitle": "Grand Junction Interagency Dispatch Area",
-  "dateLabel": "Friday, December 04",
+  "dateLabel": "Saturday, December 05",
   "areaTitle": "Grand Junction - Middle Elevation",
   "danger": "Low",
-  "lastUpdated": "12/4/2026 02:38",
+  "lastUpdated": "12/5/2026 02:39",
   "restrictions": {
     "text": "Fire restrictions may be in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -13,39 +13,39 @@
   "observations": [
     {
       "label": "ERC %",
-      "value": "31%",
+      "value": "29%",
       "limit": "> 90%",
       "triggered": false
     },
     {
       "label": "BI %",
-      "value": "10%",
+      "value": "6%",
       "limit": "> 90%",
       "triggered": false
     },
     {
       "label": "Winds",
-      "value": "10",
+      "value": "7",
       "limit": "> 15",
       "triggered": false
     },
     {
       "label": "Wind Dir",
-      "value": "ENE"
+      "value": "NE"
     },
     {
       "label": "24hr Rain",
-      "value": "0.03"
+      "value": "0.07"
     },
     {
       "label": "Max Temp",
-      "value": "42",
+      "value": "33",
       "limit": "> 80",
       "triggered": false
     },
     {
       "label": "Min Rh",
-      "value": "63",
+      "value": "55",
       "limit": "< 15",
       "triggered": false
     },
@@ -57,7 +57,7 @@
     },
     {
       "label": "Max Rh",
-      "value": "90",
+      "value": "87",
       "limit": "< 55",
       "triggered": false
     }
@@ -66,13 +66,13 @@
   "forecast": {
     "title": "Middle Elevation FDRA Extended Forecast",
     "dates": [
-      "4-Dec",
       "5-Dec",
       "6-Dec",
       "7-Dec",
       "8-Dec",
       "9-Dec",
-      "10-Dec"
+      "10-Dec",
+      "11-Dec"
     ],
     "rows": [
       {
@@ -90,12 +90,12 @@
       {
         "label": "ERC-Y Percentile",
         "values": [
-          "31%",
           "29%",
           "27%",
           "27%",
           "26%",
           "26%",
+          "24%",
           "24%"
         ],
         "hits": [
@@ -111,7 +111,7 @@
       {
         "label": "BI-Y Percentile",
         "values": [
-          "10%",
+          "6%",
           "6%",
           "6%",
           "6%",
@@ -132,13 +132,13 @@
       {
         "label": "Temperature",
         "values": [
-          "42",
           "33",
           "31",
-          "28",
+          "32",
           "27",
-          "28",
-          "30"
+          "29",
+          "32",
+          "35"
         ],
         "hits": [
           false,
@@ -153,13 +153,13 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "63",
-          "60",
-          "50",
+          "55",
           "54",
-          "54",
-          "47",
-          "48"
+          "49",
+          "51",
+          "45",
+          "44",
+          "43"
         ],
         "hits": [
           false,
@@ -174,13 +174,13 @@
       {
         "label": "Winds",
         "values": [
-          "10",
           "7",
           "5",
           "3",
           "3",
-          "6",
-          "7"
+          "5",
+          "8",
+          "11"
         ],
         "hits": [
           false,
@@ -195,21 +195,21 @@
       {
         "label": "Wind Direction",
         "values": [
-          "ENE",
-          "ENE",
-          "ENE",
+          "NE",
           "NE",
           "NNE",
-          "NE",
-          "NNE"
+          "NNE",
+          "NNE",
+          "NNE",
+          "NE"
         ]
       },
       {
         "label": "Precipitation 24hr rain",
         "values": [
-          "0.03",
-          "0.03",
-          "0.01",
+          "0.07",
+          "0.00",
+          "0.00",
           "0.00",
           "0.00",
           "0.00",
@@ -223,7 +223,7 @@
           "19",
           "19",
           "19",
-          "19",
+          "20",
           "20",
           "20"
         ],
@@ -240,13 +240,13 @@
       {
         "label": "Max Rh",
         "values": [
-          "90",
-          "88",
+          "87",
           "92",
-          "75",
-          "75",
+          "80",
+          "74",
+          "67",
           "68",
-          "69"
+          "66"
         ],
         "hits": [
           false,
@@ -261,19 +261,19 @@
       {
         "label": "ERC-Y (Actual Number 1-69)",
         "values": [
-          "11",
-          "9",
+          "8",
           "8",
           "7",
           "7",
           "6",
-          "6"
+          "6",
+          "5"
         ]
       },
       {
         "label": "BI-Y  (Actual Number 1-58)",
         "values": [
-          "5",
+          "0",
           "0",
           "0",
           "0",
