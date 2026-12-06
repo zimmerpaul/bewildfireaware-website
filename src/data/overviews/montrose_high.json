@@ -1,6 +1,6 @@
 {
-  "overview": "**Low fire danger continues across the Montrose high-elevation zone, driven by cool temps, light winds, and moist fuels.**\n- Danger stays Low through the week ahead, with ERC near 29–31% and no watchout thresholds met.\n- Light, variable winds (4–12 mph, mostly NE/ENE) and highs in the low-to-upper 20s keep fire spread potential minimal.\n- No Red Flag Warnings or NWS alerts are active; weekend forecast calls for mostly sunny skies and patchy Sunday-morning fog.\n- Stage 1 fire restrictions on BLM Uncompahgre Field Office lands (Montrose, Delta, Mesa, Ouray, San Miguel, Gunnison counties) were lifted September 18, and only standard year-round wildfire-prevention rules remain in effect.\n- No active wildfires are reported in or near this area's counties; large fires in the high elevations of Colorado remain not 100% contained but continue to show minimal activity and no new growth.",
-  "lead": "Low fire danger continues across the Montrose high-elevation zone, driven by cool temps, light winds, and moist fuels.",
+  "overview": "**Fire danger is Low today across the Montrose (High Elevation) area, held down by cold temperatures, light winds, and low fuel-dryness indices.**\n\n- Danger stays Low through the full 7-day outlook, with ERC easing slightly from 31% to 29% and BI holding steady at 36%.\n- Winter chill is the main driver: highs near 24–30°F, mostly light NE–N winds (4–13 mph), and no rain expected through Dec. 12.\n- No Watchout conditions are active — 0 of 7 local thresholds are met, and no Red Flag Warning or alerts are in effect per NWS.\n- Stage 1 fire restrictions on BLM Uncompahgre Field Office lands (Montrose, Delta, Mesa, Gunnison, Ouray, San Miguel counties) were lifted September 18, 2026, and GMUG National Forests rescinded Stage 1 restrictions beginning September 3, 2026 — no county or federal fire restrictions are currently reported in effect.\n- No active wildfires are reported in or near these counties; today's national situation report shows no incidents in Western Colorado.",
+  "lead": "Fire danger is Low today across the Montrose (High Elevation) area, held down by cold temperatures, light winds, and low fuel-dryness indices.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,13 +15,13 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
-      "name": "Programs: Public Safety and Fire: Fire and Aviation: Regional Information: Colorado: Fire Restrictions",
-      "url": "https://www.blm.gov/programs/fire/regional-info/colorado/upper-colorado-river-district"
+      "name": "Southwest District Fire Restrictions",
+      "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district-old"
     },
     {
-      "name": "Issued: December 1, 2026 Next Issuance: January 1, 2027 Outlook Period –",
-      "url": "https://www.nifc.gov/nicc-files/predictive/outlooks/monthly_seasonal_outlook.pdf"
+      "name": "Grand Mesa, Uncompahgre and Gunnison National Forests",
+      "url": "https://www.fs.usda.gov/r02/gmug/newsroom/releases/grand-mesa-uncompahgre-and-gunnison-national-forests-rescind-stage-1"
     }
   ],
-  "generated": "Saturday, December 05"
+  "generated": "Sunday, December 06"
 }

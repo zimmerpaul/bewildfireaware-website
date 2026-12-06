@@ -2,10 +2,10 @@
   "slug": "grand_junction_middle",
   "name": "Grand Junction (Middle)",
   "dispatchTitle": "Grand Junction Interagency Dispatch Area",
-  "dateLabel": "Saturday, December 05",
+  "dateLabel": "Sunday, December 06",
   "areaTitle": "Grand Junction - Middle Elevation",
   "danger": "Low",
-  "lastUpdated": "12/5/2026 02:39",
+  "lastUpdated": "12/6/2026 02:38",
   "restrictions": {
     "text": "Fire restrictions may be in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -13,7 +13,7 @@
   "observations": [
     {
       "label": "ERC %",
-      "value": "29%",
+      "value": "27%",
       "limit": "> 90%",
       "triggered": false
     },
@@ -25,7 +25,7 @@
     },
     {
       "label": "Winds",
-      "value": "7",
+      "value": "4",
       "limit": "> 15",
       "triggered": false
     },
@@ -35,17 +35,17 @@
     },
     {
       "label": "24hr Rain",
-      "value": "0.07"
+      "value": "0.00"
     },
     {
       "label": "Max Temp",
-      "value": "33",
+      "value": "31",
       "limit": "> 80",
       "triggered": false
     },
     {
       "label": "Min Rh",
-      "value": "55",
+      "value": "49",
       "limit": "< 15",
       "triggered": false
     },
@@ -57,7 +57,7 @@
     },
     {
       "label": "Max Rh",
-      "value": "87",
+      "value": "90",
       "limit": "< 55",
       "triggered": false
     }
@@ -66,13 +66,13 @@
   "forecast": {
     "title": "Middle Elevation FDRA Extended Forecast",
     "dates": [
-      "5-Dec",
       "6-Dec",
       "7-Dec",
       "8-Dec",
       "9-Dec",
       "10-Dec",
-      "11-Dec"
+      "11-Dec",
+      "12-Dec"
     ],
     "rows": [
       {
@@ -90,13 +90,13 @@
       {
         "label": "ERC-Y Percentile",
         "values": [
-          "29%",
           "27%",
           "27%",
           "26%",
           "26%",
           "24%",
-          "24%"
+          "24%",
+          "21%"
         ],
         "hits": [
           false,
@@ -132,13 +132,13 @@
       {
         "label": "Temperature",
         "values": [
-          "33",
           "31",
           "32",
-          "27",
+          "31",
           "29",
-          "32",
-          "35"
+          "34",
+          "35",
+          "26"
         ],
         "hits": [
           false,
@@ -153,13 +153,13 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "55",
-          "54",
           "49",
-          "51",
-          "45",
           "44",
-          "43"
+          "41",
+          "44",
+          "44",
+          "42",
+          "44"
         ],
         "hits": [
           false,
@@ -174,13 +174,13 @@
       {
         "label": "Winds",
         "values": [
-          "7",
-          "5",
+          "4",
           "3",
           "3",
           "5",
-          "8",
-          "11"
+          "9",
+          "11",
+          "7"
         ],
         "hits": [
           false,
@@ -196,18 +196,18 @@
         "label": "Wind Direction",
         "values": [
           "NE",
+          "NNE",
+          "NNE",
+          "NNE",
+          "NNE",
           "NE",
-          "NNE",
-          "NNE",
-          "NNE",
-          "NNE",
           "NE"
         ]
       },
       {
         "label": "Precipitation 24hr rain",
         "values": [
-          "0.07",
+          "0.00",
           "0.00",
           "0.00",
           "0.00",
@@ -222,7 +222,7 @@
           "19",
           "19",
           "19",
-          "19",
+          "20",
           "20",
           "20",
           "20"
@@ -240,13 +240,13 @@
       {
         "label": "Max Rh",
         "values": [
-          "87",
-          "92",
-          "80",
-          "74",
-          "67",
-          "68",
-          "66"
+          "90",
+          "79",
+          "70",
+          "63",
+          "64",
+          "64",
+          "65"
         ],
         "hits": [
           false,
@@ -262,11 +262,11 @@
         "label": "ERC-Y (Actual Number 1-69)",
         "values": [
           "8",
-          "8",
           "7",
           "7",
           "6",
           "6",
+          "5",
           "5"
         ]
       },
