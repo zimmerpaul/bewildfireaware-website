@@ -2,10 +2,10 @@
   "slug": "durango_upper",
   "name": "Durango (Upper)",
   "dispatchTitle": "Durango Interagency Dispatch Area",
-  "dateLabel": "Sunday, December 06",
+  "dateLabel": "Monday, December 07",
   "areaTitle": "Durango - UPPER",
   "danger": "Low",
-  "lastUpdated": "12/6/2026 2:53:47",
+  "lastUpdated": "12/7/2026 2:53:46",
   "restrictions": {
     "text": "Fire restrictions may be in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -39,7 +39,7 @@
     },
     {
       "label": "Max Temp",
-      "value": "34",
+      "value": "35",
       "limit": "> 83",
       "triggered": false
     },
@@ -57,7 +57,7 @@
     },
     {
       "label": "Max Rh",
-      "value": "75",
+      "value": "68",
       "limit": "< 31",
       "triggered": false
     }
@@ -66,13 +66,13 @@
   "forecast": {
     "title": "Upper FDRA Extended Forecast",
     "dates": [
-      "6-Dec",
       "7-Dec",
       "8-Dec",
       "9-Dec",
       "10-Dec",
       "11-Dec",
-      "12-Dec"
+      "12-Dec",
+      "13-Dec"
     ],
     "rows": [
       {
@@ -92,8 +92,8 @@
         "values": [
           "22%",
           "22%",
-          "20%",
-          "20%",
+          "22%",
+          "19%",
           "19%",
           "19%",
           "17%"
@@ -113,7 +113,7 @@
         "values": [
           "23%",
           "23%",
-          "22%",
+          "23%",
           "22%",
           "22%",
           "22%",
@@ -132,13 +132,13 @@
       {
         "label": "Temperature",
         "values": [
-          "34",
-          "34",
+          "35",
           "36",
-          "34",
-          "37",
           "38",
-          "33"
+          "36",
+          "39",
+          "32",
+          "29"
         ],
         "hits": [
           false,
@@ -154,12 +154,12 @@
         "label": "Relative Humidity",
         "values": [
           "45",
-          "46",
-          "40",
-          "40",
-          "42",
-          "40",
-          "39"
+          "36",
+          "37",
+          "41",
+          "39",
+          "41",
+          "36"
         ],
         "hits": [
           false,
@@ -175,11 +175,11 @@
         "label": "Winds",
         "values": [
           "5",
+          "8",
           "6",
-          "7",
+          "4",
+          "4",
           "6",
-          "5",
-          "5",
           "5"
         ],
         "hits": [
@@ -196,11 +196,11 @@
         "label": "Wind Direction",
         "values": [
           "NNE",
+          "N",
+          "N",
+          "N",
+          "N",
           "NNE",
-          "N",
-          "N",
-          "N",
-          "N",
           "NNE"
         ]
       },
@@ -221,7 +221,7 @@
         "values": [
           "19",
           "19",
-          "19",
+          "20",
           "20",
           "20",
           "20",
@@ -240,13 +240,13 @@
       {
         "label": "Max Rh",
         "values": [
-          "75",
-          "74",
           "68",
-          "58",
+          "65",
           "59",
+          "58",
           "57",
-          "58"
+          "59",
+          "57"
         ],
         "hits": [
           false,
@@ -261,11 +261,11 @@
       {
         "label": "ERC-Y (Actual Number 1-70)",
         "values": [
+          "9",
           "10",
           "9",
-          "7",
           "6",
-          "6",
+          "5",
           "5",
           "5"
         ]
@@ -274,8 +274,8 @@
         "label": "BI-Y  (Actual Number 1-55)",
         "values": [
           "3",
+          "4",
           "3",
-          "0",
           "0",
           "0",
           "0",
@@ -3115,24 +3115,24 @@
         [
           338,
           8
+        ],
+        [
+          339,
+          8
         ]
       ],
       "forecasted": [
-        [
-          339,
-          10
-        ],
         [
           340,
           9
         ],
         [
           341,
-          7
+          10
         ],
         [
           342,
-          6
+          9
         ],
         [
           343,
@@ -3148,6 +3148,10 @@
         ],
         [
           346,
+          5
+        ],
+        [
+          347,
           4
         ]
       ]

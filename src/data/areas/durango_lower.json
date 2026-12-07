@@ -2,10 +2,10 @@
   "slug": "durango_lower",
   "name": "Durango (Lower)",
   "dispatchTitle": "Durango Interagency Dispatch Area",
-  "dateLabel": "Sunday, December 06",
+  "dateLabel": "Monday, December 07",
   "areaTitle": "DRC Lower",
   "danger": "Low",
-  "lastUpdated": "12/6/2026 2:53:55",
+  "lastUpdated": "12/7/2026 2:53:51",
   "observations": [
     {
       "label": "ERC %",
@@ -27,7 +27,7 @@
     },
     {
       "label": "Direction",
-      "value": "N"
+      "value": "NNE"
     },
     {
       "label": "24hr Rain",
@@ -35,13 +35,13 @@
     },
     {
       "label": "Max Temp",
-      "value": "34",
+      "value": "35",
       "limit": "> 89",
       "triggered": false
     },
     {
       "label": "Min Rh %",
-      "value": "44",
+      "value": "42",
       "limit": "< 9",
       "triggered": false
     },
@@ -53,7 +53,7 @@
     },
     {
       "label": "Max Rh",
-      "value": "55",
+      "value": "57",
       "limit": "< 30",
       "triggered": false
     }
@@ -62,13 +62,13 @@
   "forecast": {
     "title": "Lower FDRA Extended Forecast",
     "dates": [
-      "6-Dec",
       "7-Dec",
       "8-Dec",
       "9-Dec",
       "10-Dec",
       "11-Dec",
-      "12-Dec"
+      "12-Dec",
+      "13-Dec"
     ],
     "rows": [
       {
@@ -87,12 +87,12 @@
         "label": "ERC-Y Percentile",
         "values": [
           "28%",
-          "29%",
-          "29%",
-          "25%",
           "32%",
           "33%",
-          "35%"
+          "32%",
+          "33%",
+          "35%",
+          "33%"
         ],
         "hits": [
           false,
@@ -108,12 +108,12 @@
         "label": "BI-Y Percentile",
         "values": [
           "29%",
-          "30%",
-          "41%",
-          "25%",
+          "50%",
+          "47%",
           "29%",
-          "33%",
-          "47%"
+          "30%",
+          "55%",
+          "45%"
         ],
         "hits": [
           false,
@@ -128,13 +128,13 @@
       {
         "label": "Temperature",
         "values": [
-          "34",
           "35",
-          "36",
-          "34",
           "37",
           "39",
-          "34"
+          "37",
+          "39",
+          "34",
+          "30"
         ],
         "hits": [
           false,
@@ -149,13 +149,13 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "44",
-          "44",
-          "38",
-          "38",
-          "38",
+          "42",
           "35",
-          "34"
+          "35",
+          "38",
+          "36",
+          "37",
+          "32"
         ],
         "hits": [
           false,
@@ -171,12 +171,12 @@
         "label": "Winds",
         "values": [
           "8",
-          "8",
+          "11",
           "10",
           "8",
-          "7",
-          "7",
-          "9"
+          "6",
+          "10",
+          "10"
         ],
         "hits": [
           false,
@@ -191,8 +191,8 @@
       {
         "label": "Wind Direction",
         "values": [
-          "N",
           "NNE",
+          "N",
           "N",
           "N",
           "N",
@@ -236,13 +236,13 @@
       {
         "label": "Max Rh",
         "values": [
-          "75",
-          "69",
-          "62",
-          "55",
+          "66",
+          "60",
+          "56",
           "57",
           "55",
-          "53"
+          "52",
+          "52"
         ],
         "hits": [
           false,
@@ -257,25 +257,25 @@
       {
         "label": "ERC-X (Actual Number 1-106)",
         "values": [
-          "36",
-          "39",
-          "40",
-          "31",
+          "38",
           "43",
+          "45",
+          "44",
           "46",
-          "47"
+          "46",
+          "45"
         ]
       },
       {
         "label": "BI-X  (Actual Number 1-285)",
         "values": [
-          "74",
+          "75",
+          "113",
+          "109",
+          "78",
           "80",
-          "100",
-          "63",
-          "72",
-          "84",
-          "109"
+          "118",
+          "107"
         ]
       }
     ]
@@ -3111,28 +3111,28 @@
         [
           338,
           2
+        ],
+        [
+          339,
+          0
         ]
       ],
       "forecasted": [
         [
-          339,
-          36
-        ],
-        [
           340,
-          39
+          38
         ],
         [
           341,
-          40
+          43
         ],
         [
           342,
-          31
+          45
         ],
         [
           343,
-          43
+          44
         ],
         [
           344,
@@ -3140,11 +3140,15 @@
         ],
         [
           345,
-          47
+          46
         ],
         [
           346,
-          48
+          45
+        ],
+        [
+          347,
+          33
         ]
       ]
     },
