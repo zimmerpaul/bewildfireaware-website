@@ -2,10 +2,10 @@
   "slug": "durango_upper",
   "name": "Durango (Upper)",
   "dispatchTitle": "Durango Interagency Dispatch Area",
-  "dateLabel": "Monday, December 07",
+  "dateLabel": "Tuesday, December 08",
   "areaTitle": "Durango - UPPER",
   "danger": "Low",
-  "lastUpdated": "12/7/2026 2:53:46",
+  "lastUpdated": "12/8/2026 2:53:47",
   "restrictions": {
     "text": "Fire restrictions may be in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -13,25 +13,25 @@
   "observations": [
     {
       "label": "ERC %",
-      "value": "22%",
-      "limit": "> 90%",
-      "triggered": false
-    },
-    {
-      "label": "BI %",
       "value": "23%",
       "limit": "> 90%",
       "triggered": false
     },
     {
+      "label": "BI %",
+      "value": "27%",
+      "limit": "> 90%",
+      "triggered": false
+    },
+    {
       "label": "Winds",
-      "value": "5",
+      "value": "7",
       "limit": "> 13",
       "triggered": false
     },
     {
       "label": "Direction",
-      "value": "NNE"
+      "value": "N"
     },
     {
       "label": "24hr Rain",
@@ -39,13 +39,13 @@
     },
     {
       "label": "Max Temp",
-      "value": "35",
+      "value": "36",
       "limit": "> 83",
       "triggered": false
     },
     {
       "label": "Min Rh %",
-      "value": "45",
+      "value": "36",
       "limit": "< 10",
       "triggered": false
     },
@@ -66,13 +66,13 @@
   "forecast": {
     "title": "Upper FDRA Extended Forecast",
     "dates": [
-      "7-Dec",
       "8-Dec",
       "9-Dec",
       "10-Dec",
       "11-Dec",
       "12-Dec",
-      "13-Dec"
+      "13-Dec",
+      "14-Dec"
     ],
     "rows": [
       {
@@ -90,13 +90,13 @@
       {
         "label": "ERC-Y Percentile",
         "values": [
-          "22%",
-          "22%",
-          "22%",
+          "23%",
+          "24%",
+          "23%",
           "19%",
-          "19%",
-          "19%",
-          "17%"
+          "20%",
+          "21%",
+          "21%"
         ],
         "hits": [
           false,
@@ -111,13 +111,13 @@
       {
         "label": "BI-Y Percentile",
         "values": [
-          "23%",
-          "23%",
-          "23%",
+          "27%",
+          "27%",
+          "26%",
           "22%",
           "22%",
-          "22%",
-          "22%"
+          "23%",
+          "23%"
         ],
         "hits": [
           false,
@@ -132,13 +132,13 @@
       {
         "label": "Temperature",
         "values": [
-          "35",
           "36",
           "38",
-          "36",
+          "41",
           "39",
-          "32",
-          "29"
+          "29",
+          "27",
+          "30"
         ],
         "hits": [
           false,
@@ -153,13 +153,13 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "45",
           "36",
-          "37",
           "41",
+          "41",
+          "40",
           "39",
-          "41",
-          "36"
+          "34",
+          "40"
         ],
         "hits": [
           false,
@@ -174,12 +174,12 @@
       {
         "label": "Winds",
         "values": [
+          "7",
+          "7",
           "5",
-          "8",
           "6",
+          "7",
           "4",
-          "4",
-          "6",
           "5"
         ],
         "hits": [
@@ -195,11 +195,11 @@
       {
         "label": "Wind Direction",
         "values": [
-          "NNE",
           "N",
           "N",
           "N",
           "N",
+          "NE",
           "NNE",
           "NNE"
         ]
@@ -220,12 +220,12 @@
         "label": "1000hr Fuels",
         "values": [
           "19",
-          "19",
           "20",
           "20",
           "20",
           "20",
-          "20"
+          "20",
+          "21"
         ],
         "hits": [
           false,
@@ -241,12 +241,12 @@
         "label": "Max Rh",
         "values": [
           "68",
+          "64",
           "65",
-          "59",
-          "58",
-          "57",
-          "59",
-          "57"
+          "60",
+          "66",
+          "60",
+          "59"
         ],
         "hits": [
           false,
@@ -261,25 +261,25 @@
       {
         "label": "ERC-Y (Actual Number 1-70)",
         "values": [
-          "9",
           "10",
-          "9",
+          "11",
+          "11",
           "6",
-          "5",
-          "5",
-          "5"
+          "6",
+          "7",
+          "7"
         ]
       },
       {
         "label": "BI-Y  (Actual Number 1-55)",
         "values": [
-          "3",
+          "7",
+          "8",
+          "6",
+          "0",
+          "2",
           "4",
-          "3",
-          "0",
-          "0",
-          "0",
-          "0"
+          "4"
         ]
       }
     ]
@@ -3119,40 +3119,44 @@
         [
           339,
           8
+        ],
+        [
+          340,
+          7
         ]
       ],
       "forecasted": [
-        [
-          340,
-          9
-        ],
         [
           341,
           10
         ],
         [
           342,
-          9
+          11
         ],
         [
           343,
-          6
+          11
         ],
         [
           344,
-          5
+          6
         ],
         [
           345,
-          5
+          6
         ],
         [
           346,
-          5
+          7
         ],
         [
           347,
-          4
+          7
+        ],
+        [
+          348,
+          7
         ]
       ]
     },

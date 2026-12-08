@@ -1,6 +1,6 @@
 {
-  "overview": "**Fire danger is Low today, driven by cold temperatures, low humidity-recovery fuels, and dry conditions across the high country.**\n- The week-ahead outlook holds steady at Low through December 13, with ERC near 29% and BI near 36% all week before fuels edge down slightly.\n- Weather turns colder and calmer: highs slide from the mid-20s today toward the high teens by December 13, with light winds and no rain in the forecast.\n- None of the 7 local watchout thresholds are currently met, and no Red Flag Warning is in effect for the area.\n- No fire restrictions are currently posted for Montrose-area counties; GMUG National Forest and county trackers show no active Stage 1 or 2 orders at this time.\n- No wildfires are reported in or near this region; the Rocky Mountain Area's only uncontained incident, the Foot Creek Fire, is burning in Wyoming's Bighorn National Forest, well outside this area, with minimal fire behavior noted in the latest report.",
-  "lead": "Fire danger is Low today, driven by cold temperatures, low humidity-recovery fuels, and dry conditions across the high country.",
+  "overview": "**Fire danger remains Low today across the Montrose (High Elevation) area, kept in check by cool air, light winds, and modest fuel dryness.**\n- Low danger holds through the week, with ERC readings staying near 27-29% and BI near 36% each day through Dec 14.\n- Weather turns breezier midweek: NWS calls for sun today near 32°, a cold night around 5°, then Wednesday warming to 37° with gusts up to 30 mph.\n- No Red Flag Warning is in effect, and 0 of 7 local watchout thresholds are currently met.\n- No fire restrictions are active in the area — Stage 1 fire restrictions on Gunnison Field Office BLM lands were lifted September 18, 2026, leaving only standard year-round wildfire prevention rules in effect.\n- No active wildfires are reported nearby; only small, routine prescribed-burn pile fires are underway in Gunnison County, posing no threat.",
+  "lead": "Fire danger remains Low today across the Montrose (High Elevation) area, kept in check by cool air, light winds, and modest fuel dryness.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,21 +15,9 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
-      "name": "Blm",
-      "url": "https://www.blm.gov/sites/default/files/docs/2026-05/BLM-CO_TRO_Fire-Prevention-Order_Stage-1_5_29_2026_SIGNED.pdf"
-    },
-    {
-      "name": "Blm",
-      "url": "https://www.blm.gov/sites/default/files/docs/2026-06/Fire%20Prevention%20Order%20UFO%20Stage%201_Draft_June_2026_signed.pdf"
-    },
-    {
-      "name": "Fire Prevention Order COS05-26-01Stage 1 Fire Restrictions -uncompahgre field office - West Slope Fire Info",
-      "url": "https://westslopefireinfo.com/blm/fire-prevention-order-cos05-26-01stage-1-fire-restrictions-uncompahgre-field-office/"
-    },
-    {
-      "name": "Montrose County - West Slope Fire Info",
-      "url": "https://westslopefireinfo.com/montrose-county/"
+      "name": "Programs: Public Safety and Fire: Fire and Aviation: Regional Information: Colorado: Fire Restrictions",
+      "url": "https://www.blm.gov/programs/fire/regional-info/colorado/fire-restrictions"
     }
   ],
-  "generated": "Monday, December 07"
+  "generated": "Tuesday, December 08"
 }
