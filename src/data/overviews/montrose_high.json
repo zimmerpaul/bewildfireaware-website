@@ -1,6 +1,6 @@
 {
-  "overview": "**Fire danger remains Low today across the Montrose (High Elevation) area, kept in check by cool air, light winds, and modest fuel dryness.**\n- Low danger holds through the week, with ERC readings staying near 27-29% and BI near 36% each day through Dec 14.\n- Weather turns breezier midweek: NWS calls for sun today near 32°, a cold night around 5°, then Wednesday warming to 37° with gusts up to 30 mph.\n- No Red Flag Warning is in effect, and 0 of 7 local watchout thresholds are currently met.\n- No fire restrictions are active in the area — Stage 1 fire restrictions on Gunnison Field Office BLM lands were lifted September 18, 2026, leaving only standard year-round wildfire prevention rules in effect.\n- No active wildfires are reported nearby; only small, routine prescribed-burn pile fires are underway in Gunnison County, posing no threat.",
-  "lead": "Fire danger remains Low today across the Montrose (High Elevation) area, kept in check by cool air, light winds, and modest fuel dryness.",
+  "overview": "**Fire danger across the Montrose High Elevation area remains Low today, driven by cold temps, high fuel moisture, and lingering snow/rain.**\n- The 7-day outlook holds steady at Low through December 15, with ERC near 27–29% and BI around 36%.\n- Winter weather is the main driver: highs stay in the teens to upper 30s with periodic light rain/snow and winds up to 22 mph from the N/NE.\n- None of the 7 local watchout thresholds are met, and no Red Flag Warning or fire weather watch is active for this area.\n- Stage 1 fire restrictions across the Uncompahgre and Gunnison BLM field offices were lifted in September, with only standard year-round wildfire prevention rules remaining in effect; no new county or forest restrictions have been reported since.\n- No active wildfires are burning in or near these counties; the only uncontained large fire in this week's national situation report is in Wyoming, outside this area.",
+  "lead": "Fire danger across the Montrose High Elevation area remains Low today, driven by cold temps, high fuel moisture, and lingering snow/rain.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,9 +15,9 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
-      "name": "Programs: Public Safety and Fire: Fire and Aviation: Regional Information: Colorado: Fire Restrictions",
-      "url": "https://www.blm.gov/programs/fire/regional-info/colorado/fire-restrictions"
+      "name": "Southwest District Fire Restrictions",
+      "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district-old"
     }
   ],
-  "generated": "Tuesday, December 08"
+  "generated": "Wednesday, December 09"
 }
