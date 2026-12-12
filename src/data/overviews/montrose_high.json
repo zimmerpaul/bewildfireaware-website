@@ -1,6 +1,6 @@
 {
-  "overview": "**Fire danger across the Montrose High Elevation area remains Low today, driven by cold temps, high fuel moisture, and lingering snow/rain.**\n- The 7-day outlook holds steady at Low through December 15, with ERC near 27–29% and BI around 36%.\n- Winter weather is the main driver: highs stay in the teens to upper 30s with periodic light rain/snow and winds up to 22 mph from the N/NE.\n- None of the 7 local watchout thresholds are met, and no Red Flag Warning or fire weather watch is active for this area.\n- Stage 1 fire restrictions across the Uncompahgre and Gunnison BLM field offices were lifted in September, with only standard year-round wildfire prevention rules remaining in effect; no new county or forest restrictions have been reported since.\n- No active wildfires are burning in or near these counties; the only uncontained large fire in this week's national situation report is in Wyoming, outside this area.",
-  "lead": "Fire danger across the Montrose High Elevation area remains Low today, driven by cold temps, high fuel moisture, and lingering snow/rain.",
+  "overview": "**Fire danger remains Low across the Montrose (High Elevation) area today, with cold temperatures and incoming snow keeping fuels damp.**\n- The adjective fire danger rating stays Low every day through the Dec 11–17 forecast period, with ERC and BI percentiles easing slightly from 33%/38% today to 27%/36% by Dec 17.\n- Tonight brings snow showers and patchy blowing snow between 11pm and 3am, with west winds gusting to 40 mph before clearing to sunny, colder weather this weekend.\n- Only 1 of 7 local watchout thresholds is met today (winds at 16 mph exceeding the local trigger); no Red Flag Warning is in effect for the area.\n- Stage 1 fire restrictions that covered Montrose, Delta, Gunnison, Ouray, San Miguel and Hinsdale counties plus GMUG National Forest lands were lifted thanks to recent significant rainfall this fall, and no county or federal restrictions are currently posted.\n- No active wildfires are reported in or near this area's counties; there are currently no active wildfires burning in Delta County, and conditions elsewhere on the Western Slope are quiet.",
+  "lead": "Fire danger remains Low across the Montrose (High Elevation) area today, with cold temperatures and incoming snow keeping fuels damp.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -16,8 +16,16 @@
     },
     {
       "name": "Southwest District Fire Restrictions",
-      "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district-old"
+      "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district"
+    },
+    {
+      "name": "Fire restrictions lifted",
+      "url": "https://www.montrosepress.com/free_access/fire-restrictions-lifted/article_ddb8bf57-5cc8-4943-8a5c-7af2c5ced91e.html"
+    },
+    {
+      "name": "Active Wildfires",
+      "url": "https://www.deltacountyco.gov/720/Active-Wildfires"
     }
   ],
-  "generated": "Wednesday, December 09"
+  "generated": "Friday, December 11"
 }
