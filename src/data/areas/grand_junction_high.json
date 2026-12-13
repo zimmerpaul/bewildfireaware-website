@@ -2,10 +2,10 @@
   "slug": "grand_junction_high",
   "name": "Grand Junction (High)",
   "dispatchTitle": "Grand Junction Interagency Dispatch Area",
-  "dateLabel": "Friday, December 11",
+  "dateLabel": "Saturday, December 12",
   "areaTitle": "Grand Junction - High Elevation",
   "danger": "Low",
-  "lastUpdated": "12/11/2026 02:38",
+  "lastUpdated": "12/12/2026 02:38",
   "restrictions": {
     "text": "Fire restrictions may be in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -25,27 +25,27 @@
     },
     {
       "label": "Winds",
-      "value": "14",
+      "value": "11",
       "limit": "> 15",
       "triggered": false
     },
     {
       "label": "Wind Dir",
-      "value": "NNE"
+      "value": "ENE"
     },
     {
       "label": "24hr Rain",
-      "value": "0.04"
+      "value": "0.17"
     },
     {
       "label": "Max Temp",
-      "value": "35",
+      "value": "15",
       "limit": "> 75",
       "triggered": false
     },
     {
       "label": "Min Rh",
-      "value": "44",
+      "value": "51",
       "limit": "< 20",
       "triggered": false
     },
@@ -57,7 +57,7 @@
     },
     {
       "label": "Max Rh",
-      "value": "84",
+      "value": "88",
       "limit": "< 55",
       "triggered": false
     }
@@ -66,13 +66,13 @@
   "forecast": {
     "title": "High Elevation FDRA Extended Forecast",
     "dates": [
-      "11-Dec",
       "12-Dec",
       "13-Dec",
       "14-Dec",
       "15-Dec",
       "16-Dec",
-      "17-Dec"
+      "17-Dec",
+      "18-Dec"
     ],
     "rows": [
       {
@@ -93,7 +93,7 @@
           "39%",
           "39%",
           "39%",
-          "39%",
+          "36%",
           "36%",
           "36%",
           "36%"
@@ -132,13 +132,13 @@
       {
         "label": "Temperature",
         "values": [
-          "35",
-          "14",
+          "15",
           "13",
-          "17",
+          "18",
           "23",
-          "22",
-          "31"
+          "20",
+          "28",
+          "25"
         ],
         "hits": [
           false,
@@ -153,13 +153,13 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "44",
           "51",
-          "44",
-          "65",
+          "42",
           "67",
-          "52",
-          "38"
+          "71",
+          "53",
+          "41",
+          "50"
         ],
         "hits": [
           false,
@@ -174,12 +174,12 @@
       {
         "label": "Winds",
         "values": [
-          "14",
+          "11",
           "8",
-          "9",
-          "8",
-          "9",
-          "9",
+          "10",
+          "11",
+          "11",
+          "6",
           "5"
         ],
         "hits": [
@@ -195,10 +195,10 @@
       {
         "label": "Wind Direction",
         "values": [
-          "NNE",
           "ENE",
           "NNE",
           "ENE",
+          "NE",
           "NE",
           "NNE",
           "NNE"
@@ -207,11 +207,11 @@
       {
         "label": "Precipitation 24hr rain",
         "values": [
-          "0.04",
-          "0.08",
+          "0.17",
           "0.00",
-          "0.03",
-          "0.01",
+          "0.04",
+          "0.05",
+          "0.02",
           "0.00",
           "0.00"
         ]
@@ -240,13 +240,13 @@
       {
         "label": "Max Rh",
         "values": [
-          "84",
-          "92",
-          "87",
-          "86",
           "88",
+          "89",
+          "86",
+          "87",
           "83",
-          "62"
+          "64",
+          "65"
         ],
         "hits": [
           false,

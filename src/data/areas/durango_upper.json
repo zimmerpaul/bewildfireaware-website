@@ -2,10 +2,10 @@
   "slug": "durango_upper",
   "name": "Durango (Upper)",
   "dispatchTitle": "Durango Interagency Dispatch Area",
-  "dateLabel": "Friday, December 11",
+  "dateLabel": "Saturday, December 12",
   "areaTitle": "Durango - UPPER",
   "danger": "Low",
-  "lastUpdated": "12/11/2026 2:53:51",
+  "lastUpdated": "12/12/2026 2:53:46",
   "restrictions": {
     "text": "Fire restrictions may be in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -25,13 +25,13 @@
     },
     {
       "label": "Winds",
-      "value": "7",
+      "value": "9",
       "limit": "> 13",
       "triggered": false
     },
     {
       "label": "Direction",
-      "value": "NNE"
+      "value": "NE"
     },
     {
       "label": "24hr Rain",
@@ -39,13 +39,13 @@
     },
     {
       "label": "Max Temp",
-      "value": "44",
+      "value": "30",
       "limit": "> 83",
       "triggered": false
     },
     {
       "label": "Min Rh %",
-      "value": "41",
+      "value": "33",
       "limit": "< 10",
       "triggered": false
     },
@@ -57,7 +57,7 @@
     },
     {
       "label": "Max Rh",
-      "value": "78",
+      "value": "72",
       "limit": "< 31",
       "triggered": false
     }
@@ -66,13 +66,13 @@
   "forecast": {
     "title": "Upper FDRA Extended Forecast",
     "dates": [
-      "11-Dec",
       "12-Dec",
       "13-Dec",
       "14-Dec",
       "15-Dec",
       "16-Dec",
-      "17-Dec"
+      "17-Dec",
+      "18-Dec"
     ],
     "rows": [
       {
@@ -93,9 +93,9 @@
           "25%",
           "26%",
           "23%",
-          "19%",
-          "22%",
+          "23%",
           "25%",
+          "26%",
           "26%"
         ],
         "hits": [
@@ -112,10 +112,10 @@
         "label": "BI-Y Percentile",
         "values": [
           "29%",
+          "30%",
+          "27%",
+          "26%",
           "29%",
-          "26%",
-          "22%",
-          "26%",
           "29%",
           "29%"
         ],
@@ -132,13 +132,13 @@
       {
         "label": "Temperature",
         "values": [
-          "44",
-          "29",
+          "30",
           "28",
-          "29",
+          "33",
           "34",
           "36",
-          "42"
+          "38",
+          "38"
         ],
         "hits": [
           false,
@@ -153,13 +153,13 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "41",
-          "37",
+          "33",
           "25",
-          "40",
-          "44",
-          "34",
-          "27"
+          "39",
+          "48",
+          "37",
+          "30",
+          "34"
         ],
         "hits": [
           false,
@@ -174,11 +174,11 @@
       {
         "label": "Winds",
         "values": [
-          "7",
+          "9",
           "8",
           "7",
           "5",
-          "4",
+          "5",
           "4",
           "4"
         ],
@@ -195,12 +195,12 @@
       {
         "label": "Wind Direction",
         "values": [
-          "NNE",
           "NE",
           "N",
           "N",
           "N",
           "N",
+          "NNE",
           "NNE"
         ]
       },
@@ -240,13 +240,13 @@
       {
         "label": "Max Rh",
         "values": [
-          "78",
-          "78",
-          "61",
-          "60",
-          "64",
-          "62",
-          "55"
+          "72",
+          "66",
+          "66",
+          "70",
+          "69",
+          "56",
+          "57"
         ],
         "hits": [
           false,
@@ -261,13 +261,13 @@
       {
         "label": "ERC-Y (Actual Number 1-70)",
         "values": [
-          "13",
+          "12",
           "13",
           "11",
-          "5",
-          "9",
+          "10",
           "13",
-          "14"
+          "15",
+          "15"
         ]
       },
       {
@@ -275,10 +275,10 @@
         "values": [
           "11",
           "11",
-          "7",
-          "0",
+          "8",
           "7",
           "9",
+          "10",
           "10"
         ]
       }
@@ -3135,28 +3135,28 @@
         [
           343,
           5
+        ],
+        [
+          344,
+          5
         ]
       ],
       "forecasted": [
         [
-          344,
-          13
-        ],
-        [
           345,
-          13
+          12
         ],
         [
           346,
-          11
+          13
         ],
         [
           347,
-          5
+          11
         ],
         [
           348,
-          9
+          10
         ],
         [
           349,
@@ -3164,11 +3164,15 @@
         ],
         [
           350,
-          14
+          15
         ],
         [
           351,
           15
+        ],
+        [
+          352,
+          16
         ]
       ]
     },

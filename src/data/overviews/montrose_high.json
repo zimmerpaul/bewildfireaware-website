@@ -1,6 +1,6 @@
 {
-  "overview": "**Fire danger remains Low across the Montrose (High Elevation) area today, with cold temperatures and incoming snow keeping fuels damp.**\n- The adjective fire danger rating stays Low every day through the Dec 11–17 forecast period, with ERC and BI percentiles easing slightly from 33%/38% today to 27%/36% by Dec 17.\n- Tonight brings snow showers and patchy blowing snow between 11pm and 3am, with west winds gusting to 40 mph before clearing to sunny, colder weather this weekend.\n- Only 1 of 7 local watchout thresholds is met today (winds at 16 mph exceeding the local trigger); no Red Flag Warning is in effect for the area.\n- Stage 1 fire restrictions that covered Montrose, Delta, Gunnison, Ouray, San Miguel and Hinsdale counties plus GMUG National Forest lands were lifted thanks to recent significant rainfall this fall, and no county or federal restrictions are currently posted.\n- No active wildfires are reported in or near this area's counties; there are currently no active wildfires burning in Delta County, and conditions elsewhere on the Western Slope are quiet.",
-  "lead": "Fire danger remains Low across the Montrose (High Elevation) area today, with cold temperatures and incoming snow keeping fuels damp.",
+  "overview": "**Low fire danger continues across the Montrose high-elevation zone, with elevated winds the only flag today.**\n- Danger stays Low all week, with ERC near 27–31% and BI readings running higher (36%) but flat through Dec 18.\n- Today's winds hit 16 mph ENE, topping the local threshold—1 of 7 watchout criteria triggered—though NWS shows lighter 5–10 mph winds returning tonight into Sunday.\n- No Red Flag Warning or other NWS alerts are active for this area.\n- Fire restrictions: BLM Uncompahgre/Gunnison Field Offices and the GMUG National Forests lifted their Stage 1 restrictions in early-to-mid September 2026; only standard year-round fire rules apply in Montrose, Delta, Mesa, Ouray, San Miguel, and Gunnison counties.\n- No active wildfires are reported in or near these counties in today's national situation report.\n- Light recent moisture (0.06\") and cold temps (highs in the teens-20s) keep fuels locked up through midweek.",
+  "lead": "Low fire danger continues across the Montrose high-elevation zone, with elevated winds the only flag today.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,17 +15,21 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
+      "name": "BLM Gunnison Field Office Implements Stage 1 Fire Restrictions",
+      "url": "https://www.blm.gov/announcement/blm-gunnison-field-office-implements-stage-1-fire-restrictions"
+    },
+    {
       "name": "Southwest District Fire Restrictions",
       "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district"
     },
     {
-      "name": "Fire restrictions lifted",
-      "url": "https://www.montrosepress.com/free_access/fire-restrictions-lifted/article_ddb8bf57-5cc8-4943-8a5c-7af2c5ced91e.html"
+      "name": "Blm",
+      "url": "https://www.blm.gov/sites/default/files/docs/2026-06/Fire%20Prevention%20Order%20UFO%20Stage%201_Draft_June_2026_signed.pdf"
     },
     {
-      "name": "Active Wildfires",
-      "url": "https://www.deltacountyco.gov/720/Active-Wildfires"
+      "name": "Fire Prevention Order COS05-26-01Stage 1 Fire Restrictions -uncompahgre field office - West Slope Fire Info",
+      "url": "https://westslopefireinfo.com/blm/fire-prevention-order-cos05-26-01stage-1-fire-restrictions-uncompahgre-field-office/"
     }
   ],
-  "generated": "Friday, December 11"
+  "generated": "Saturday, December 12"
 }
