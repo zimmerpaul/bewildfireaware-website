@@ -1,6 +1,6 @@
 {
-  "overview": "**Low fire danger continues across the Montrose high-elevation zone, with cool temperatures and recent moisture keeping fuels damp.**\n- The 7-day outlook holds steady at Low danger through December 19, with ERC easing slightly from 29% to 27%.\n- A weak weather system brings light snow tonight before Monday's sunny, colder high near 28°F with light west winds.\n- No Red Flag Warning is in effect, and 0 of 7 local watchout thresholds are currently met.\n- No active stage fire restrictions remain in the Uncompahgre or Gunnison BLM field offices; Stage 1 restrictions have been lifted, with only standard year-round wildfire prevention rules remaining in effect; Ouray County restrictions were also rescinded.\n- No wildfires are currently burning in or near these counties, and today's national situation report lists no incidents in this area.",
-  "lead": "Low fire danger continues across the Montrose high-elevation zone, with cool temperatures and recent moisture keeping fuels damp.",
+  "overview": "**Fire danger remains Low in the Montrose High Elevation zone today, driven by cool temps, recent moisture, and low fuel-dryness indices (ERC 29%, BI 36%).**\n- Forecast holds Low danger through December 20, with ERC easing slightly to 27% and BI flat at 36% all week.\n- A weak system brings a chance of snow showers Tuesday night, with winds gusting to 40 mph and lows near 12°F.\n- 0 of 7 local watchout thresholds are met, and no Red Flag Warning is active for the area.\n- No fire restrictions are currently in effect on BLM, U.S. Forest Service (GMUG), or county lands across Montrose, Delta, Ouray, Gunnison, San Miguel, and neighboring counties — all Stage 1 orders were rescinded by early September.\n- No active wildfires are reported in or near this area's counties in today's national sit report.",
+  "lead": "Fire danger remains Low in the Montrose High Elevation zone today, driven by cool temps, recent moisture, and low fuel-dryness indices (ERC 29%, BI 36%).",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,9 +15,21 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
-      "name": "Programs: Public Safety and Fire: Fire and Aviation: Regional Information: Colorado: Fire Restrictions",
-      "url": "https://www.blm.gov/programs/fire/regional-info/colorado/fire-restrictions"
+      "name": "All Fire Restrictions Have Been Lifted in Montrose County • Montrose County",
+      "url": "https://www.montrosecounty.net/m/newsflash/Home/Detail/1297"
+    },
+    {
+      "name": "Blm",
+      "url": "https://www.blm.gov/sites/default/files/docs/2026-05/BLM-CO_TRO_Fire-Prevention-Order_Stage-1_5_29_2026_SIGNED.pdf"
+    },
+    {
+      "name": "Montrose County enters Stage 1 fire restrictions",
+      "url": "https://www.montrosepress.com/free_access/montrose-county-enters-stage-1-fire-restrictions/article_c460c44e-dd1f-42d0-899f-97775ad49957.html"
+    },
+    {
+      "name": "Blm",
+      "url": "https://www.blm.gov/sites/default/files/docs/2026-06/Fire%20Prevention%20Order%20UFO%20Stage%201_Draft_June_2026_signed.pdf"
     }
   ],
-  "generated": "Sunday, December 13"
+  "generated": "Monday, December 14"
 }

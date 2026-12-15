@@ -2,10 +2,10 @@
   "slug": "montrose_west",
   "name": "Montrose (West)",
   "dispatchTitle": "Montrose Interagency Dispatch Area",
-  "dateLabel": "Sunday, December 13",
+  "dateLabel": "Monday, December 14",
   "areaTitle": "Montrose - West",
   "danger": "Low",
-  "lastUpdated": "12/13/2026 03:11",
+  "lastUpdated": "12/14/2026 03:11",
   "restrictions": {
     "text": "Fire restrictions in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -19,13 +19,13 @@
     },
     {
       "label": "BI %",
-      "value": "32%",
+      "value": "35%",
       "limit": "> 90%",
       "triggered": false
     },
     {
       "label": "Winds",
-      "value": "11",
+      "value": "14",
       "limit": "> 15",
       "triggered": false
     },
@@ -39,13 +39,13 @@
     },
     {
       "label": "Max Temp",
-      "value": "32",
+      "value": "37",
       "limit": "> 85",
       "triggered": false
     },
     {
       "label": "Min Rh",
-      "value": "24",
+      "value": "36",
       "limit": "< 20",
       "triggered": false
     },
@@ -57,7 +57,7 @@
     },
     {
       "label": "Max Rh",
-      "value": "70",
+      "value": "72",
       "limit": "< 55",
       "triggered": false
     }
@@ -66,13 +66,13 @@
   "forecast": {
     "title": "West FDRA Extended Forecast",
     "dates": [
-      "13-Dec",
       "14-Dec",
       "15-Dec",
       "16-Dec",
       "17-Dec",
       "18-Dec",
-      "19-Dec"
+      "19-Dec",
+      "20-Dec"
     ],
     "rows": [
       {
@@ -93,10 +93,10 @@
           "24%",
           "24%",
           "24%",
-          "22%",
           "24%",
-          "25%",
-          "27%"
+          "18%",
+          "24%",
+          "25%"
         ],
         "hits": [
           false,
@@ -111,13 +111,13 @@
       {
         "label": "BI-Y Percentile",
         "values": [
-          "32%",
           "35%",
-          "21%",
+          "23%",
+          "24%",
           "19%",
+          "16%",
           "19%",
-          "21%",
-          "21%"
+          "24%"
         ],
         "hits": [
           false,
@@ -132,13 +132,13 @@
       {
         "label": "Temperature",
         "values": [
-          "32",
-          "36",
+          "37",
+          "40",
           "41",
-          "36",
+          "38",
           "39",
-          "39",
-          "42"
+          "42",
+          "45"
         ],
         "hits": [
           false,
@@ -153,13 +153,13 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "24",
           "36",
-          "41",
-          "39",
+          "43",
+          "30",
           "28",
-          "35",
-          "34"
+          "33",
+          "34",
+          "36"
         ],
         "hits": [
           false,
@@ -174,13 +174,13 @@
       {
         "label": "Winds",
         "values": [
-          "11",
-          "12",
-          "7",
+          "14",
           "6",
-          "4",
+          "10",
           "5",
-          "5"
+          "7",
+          "4",
+          "7"
         ],
         "hits": [
           false,
@@ -196,9 +196,9 @@
         "label": "Wind Direction",
         "values": [
           "N",
+          "N",
+          "N",
           "NNE",
-          "N",
-          "N",
           "NNE",
           "NNE",
           "NNE"
@@ -240,20 +240,20 @@
       {
         "label": "Max Relative Humidity",
         "values": [
-          "70",
-          "67",
-          "84",
+          "72",
+          "78",
           "81",
-          "50",
+          "52",
+          "59",
           "58",
-          "56"
+          "61"
         ],
         "hits": [
           false,
           false,
           false,
-          false,
           true,
+          false,
           false,
           false
         ]
@@ -263,23 +263,23 @@
         "values": [
           "28",
           "28",
-          "28",
-          "26",
           "27",
           "28",
+          "23",
+          "27",
           "29"
         ]
       },
       {
         "label": "BI-Y  (Actual Number 1-66)",
         "values": [
-          "22",
-          "23",
+          "24",
           "18",
-          "16",
+          "20",
           "17",
-          "18",
-          "17"
+          "14",
+          "16",
+          "20"
         ]
       }
     ]
@@ -3142,13 +3142,13 @@
         [
           345,
           27
+        ],
+        [
+          346,
+          28
         ]
       ],
       "forecasted": [
-        [
-          345,
-          28
-        ],
         [
           346,
           28
@@ -3159,18 +3159,22 @@
         ],
         [
           348,
-          26
-        ],
-        [
-          349,
           27
         ],
         [
-          350,
+          349,
           28
         ],
         [
+          350,
+          23
+        ],
+        [
           351,
+          27
+        ],
+        [
+          352,
           29
         ]
       ]

@@ -2,10 +2,10 @@
   "slug": "durango_upper",
   "name": "Durango (Upper)",
   "dispatchTitle": "Durango Interagency Dispatch Area",
-  "dateLabel": "Sunday, December 13",
+  "dateLabel": "Monday, December 14",
   "areaTitle": "Durango - UPPER",
   "danger": "Low",
-  "lastUpdated": "12/13/2026 2:53:45",
+  "lastUpdated": "12/14/2026 2:53:46",
   "restrictions": {
     "text": "Fire restrictions may be in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -39,13 +39,13 @@
     },
     {
       "label": "Max Temp",
-      "value": "28",
+      "value": "32",
       "limit": "> 83",
       "triggered": false
     },
     {
       "label": "Min Rh %",
-      "value": "24",
+      "value": "38",
       "limit": "< 10",
       "triggered": false
     },
@@ -66,13 +66,13 @@
   "forecast": {
     "title": "Upper FDRA Extended Forecast",
     "dates": [
-      "13-Dec",
       "14-Dec",
       "15-Dec",
       "16-Dec",
       "17-Dec",
       "18-Dec",
-      "19-Dec"
+      "19-Dec",
+      "20-Dec"
     ],
     "rows": [
       {
@@ -94,9 +94,9 @@
           "25%",
           "25%",
           "23%",
-          "25%",
+          "24%",
           "26%",
-          "28%"
+          "29%"
         ],
         "hits": [
           false,
@@ -112,11 +112,11 @@
         "label": "BI-Y Percentile",
         "values": [
           "29%",
-          "30%",
+          "29%",
           "29%",
           "26%",
-          "29%",
-          "29%",
+          "27%",
+          "30%",
           "31%"
         ],
         "hits": [
@@ -132,13 +132,13 @@
       {
         "label": "Temperature",
         "values": [
-          "28",
-          "31",
+          "32",
+          "36",
           "37",
-          "33",
-          "38",
           "37",
-          "40"
+          "37",
+          "41",
+          "43"
         ],
         "hits": [
           false,
@@ -153,13 +153,13 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "24",
           "38",
-          "43",
+          "46",
+          "32",
+          "30",
+          "32",
           "37",
-          "28",
-          "33",
-          "35"
+          "37"
         ],
         "hits": [
           false,
@@ -175,12 +175,12 @@
         "label": "Winds",
         "values": [
           "8",
-          "8",
-          "6",
-          "6",
+          "5",
+          "7",
           "4",
-          "4",
-          "3"
+          "5",
+          "3",
+          "4"
         ],
         "hits": [
           false,
@@ -198,10 +198,10 @@
           "N",
           "N",
           "N",
-          "N",
-          "N",
           "NNE",
-          "N"
+          "NNE",
+          "N",
+          "NNE"
         ]
       },
       {
@@ -220,7 +220,7 @@
         "label": "1000hr Fuels",
         "values": [
           "20",
-          "20",
+          "21",
           "21",
           "21",
           "21",
@@ -241,12 +241,12 @@
         "label": "Max Rh",
         "values": [
           "66",
-          "64",
-          "69",
-          "67",
-          "50",
-          "53",
-          "56"
+          "70",
+          "70",
+          "51",
+          "54",
+          "59",
+          "61"
         ],
         "hits": [
           false,
@@ -261,24 +261,24 @@
       {
         "label": "ERC-Y (Actual Number 1-70)",
         "values": [
-          "12",
-          "12",
-          "12",
           "11",
-          "13",
-          "14",
-          "17"
+          "12",
+          "12",
+          "10",
+          "11",
+          "15",
+          "18"
         ]
       },
       {
         "label": "BI-Y  (Actual Number 1-55)",
         "values": [
           "11",
-          "11",
-          "9",
-          "7",
-          "9",
           "10",
+          "10",
+          "6",
+          "7",
+          "11",
           "13"
         ]
       }
@@ -3143,16 +3143,16 @@
         [
           345,
           5
+        ],
+        [
+          346,
+          4
         ]
       ],
       "forecasted": [
         [
-          346,
-          12
-        ],
-        [
           347,
-          12
+          11
         ],
         [
           348,
@@ -3160,23 +3160,27 @@
         ],
         [
           349,
-          11
+          12
         ],
         [
           350,
-          13
+          10
         ],
         [
           351,
-          14
+          11
         ],
         [
           352,
-          17
+          15
         ],
         [
           353,
-          19
+          18
+        ],
+        [
+          354,
+          18
         ]
       ]
     },
