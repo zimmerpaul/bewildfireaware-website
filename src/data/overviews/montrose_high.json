@@ -1,6 +1,6 @@
 {
-  "overview": "**Fire danger remains LOW across the Montrose High Elevation zone today, driven by cool, snowy weather even as winds briefly crossed a local threshold.**\n\n- Danger holds Low through Dec. 21, with ERC easing to 27% and BI flat at 36% all week.\n- Tonight's main driver is a NW 20-30 mph wind (gusts to 50 mph) bringing snow showers and blowing snow, after today's NE wind hit 20 mph — the one threshold (of 7) flagged.\n- No Red Flag Warning or other NWS alerts are active for the area.\n- Stage 1 fire restrictions on BLM Uncompahgre Field Office lands (Montrose, Delta, Mesa, Gunnison, Ouray, San Miguel counties) have been lifted, with only standard year-round wildfire prevention rules now in effect.\n- No active wildfires are burning in or near this area's counties; the only item in today's national sit report, the Foot Creek fire, is in Wyoming and not local.\n- Expect colder temps, fresh snow, and rising fuel moisture to keep fire activity minimal into next week.",
-  "lead": "Fire danger remains LOW across the Montrose High Elevation zone today, driven by cool, snowy weather even as winds briefly crossed a local threshold.",
+  "overview": "**Fire danger is Low today, with light fuel dryness offset slightly by gusty 22 mph east-northeast winds.**\n- Only 1 of 7 local watchout thresholds is met today — wind speed exceeds the local benchmark.\n- The 7-day outlook holds Low danger through December 22, with ERC near 27% and BI steady around 36%.\n- Winds ease to 8–11 mph midweek before picking back up to 18 mph by the weekend; no Red Flag Warning or other NWS alerts are active for the area.\nStage 1 fire restrictions across BLM Uncompahgre Field Office lands (Montrose, Delta, Ouray, San Miguel, and part of Gunnison County) have been lifted, with only standard year-round wildfire prevention rules in effect.\n- No active wildfires are currently reported in or near this area's counties; the only item on today's national sit report (Foot Creek, Wyoming) is well outside the region.",
+  "lead": "Fire danger is Low today, with light fuel dryness offset slightly by gusty 22 mph east-northeast winds.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,9 +15,9 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
-      "name": "Southwest District Fire Restrictions",
-      "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district-old"
+      "name": "Programs: Public Safety and Fire: Fire and Aviation: Regional Information: Colorado: Fire Restrictions",
+      "url": "https://www.blm.gov/programs/fire/regional-info/colorado/fire-restrictions"
     }
   ],
-  "generated": "Tuesday, December 15"
+  "generated": "Wednesday, December 16"
 }
