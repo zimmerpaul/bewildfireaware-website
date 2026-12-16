@@ -1,6 +1,6 @@
 {
-  "overview": "**Fire danger remains Low in the Montrose High Elevation zone today, driven by cool temps, recent moisture, and low fuel-dryness indices (ERC 29%, BI 36%).**\n- Forecast holds Low danger through December 20, with ERC easing slightly to 27% and BI flat at 36% all week.\n- A weak system brings a chance of snow showers Tuesday night, with winds gusting to 40 mph and lows near 12°F.\n- 0 of 7 local watchout thresholds are met, and no Red Flag Warning is active for the area.\n- No fire restrictions are currently in effect on BLM, U.S. Forest Service (GMUG), or county lands across Montrose, Delta, Ouray, Gunnison, San Miguel, and neighboring counties — all Stage 1 orders were rescinded by early September.\n- No active wildfires are reported in or near this area's counties in today's national sit report.",
-  "lead": "Fire danger remains Low in the Montrose High Elevation zone today, driven by cool temps, recent moisture, and low fuel-dryness indices (ERC 29%, BI 36%).",
+  "overview": "**Fire danger remains LOW across the Montrose High Elevation zone today, driven by cool, snowy weather even as winds briefly crossed a local threshold.**\n\n- Danger holds Low through Dec. 21, with ERC easing to 27% and BI flat at 36% all week.\n- Tonight's main driver is a NW 20-30 mph wind (gusts to 50 mph) bringing snow showers and blowing snow, after today's NE wind hit 20 mph — the one threshold (of 7) flagged.\n- No Red Flag Warning or other NWS alerts are active for the area.\n- Stage 1 fire restrictions on BLM Uncompahgre Field Office lands (Montrose, Delta, Mesa, Gunnison, Ouray, San Miguel counties) have been lifted, with only standard year-round wildfire prevention rules now in effect.\n- No active wildfires are burning in or near this area's counties; the only item in today's national sit report, the Foot Creek fire, is in Wyoming and not local.\n- Expect colder temps, fresh snow, and rising fuel moisture to keep fire activity minimal into next week.",
+  "lead": "Fire danger remains LOW across the Montrose High Elevation zone today, driven by cool, snowy weather even as winds briefly crossed a local threshold.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,21 +15,9 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
-      "name": "All Fire Restrictions Have Been Lifted in Montrose County • Montrose County",
-      "url": "https://www.montrosecounty.net/m/newsflash/Home/Detail/1297"
-    },
-    {
-      "name": "Blm",
-      "url": "https://www.blm.gov/sites/default/files/docs/2026-05/BLM-CO_TRO_Fire-Prevention-Order_Stage-1_5_29_2026_SIGNED.pdf"
-    },
-    {
-      "name": "Montrose County enters Stage 1 fire restrictions",
-      "url": "https://www.montrosepress.com/free_access/montrose-county-enters-stage-1-fire-restrictions/article_c460c44e-dd1f-42d0-899f-97775ad49957.html"
-    },
-    {
-      "name": "Blm",
-      "url": "https://www.blm.gov/sites/default/files/docs/2026-06/Fire%20Prevention%20Order%20UFO%20Stage%201_Draft_June_2026_signed.pdf"
+      "name": "Southwest District Fire Restrictions",
+      "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district-old"
     }
   ],
-  "generated": "Monday, December 14"
+  "generated": "Tuesday, December 15"
 }
