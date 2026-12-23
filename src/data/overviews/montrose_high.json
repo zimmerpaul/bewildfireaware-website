@@ -1,6 +1,6 @@
 {
-  "overview": "**Low fire danger continues across the Montrose high-elevation zone today, driven by cold temperatures, fresh snow, and strong winds rather than dry fuels.**\n- Danger stays Low all week, with ERC easing from 35% today to 31% by Dec. 28 as more moisture moves in.\n- Today's main driver is wind and snow: gusts to 40 mph with snow showers, then bitter cold overnight near 1°F with wind chills to -13.\n- No watchout conditions are active — 0 of 7 local thresholds met, and no Red Flag Warning is in effect for the area.\n- BLM Uncompahgre Field Office Stage 1 Fire Restrictions remain in effect through Dec. 31, 2026, or until rescinded, covering Montrose, Delta, Mesa, Gunnison, Ouray and San Miguel counties.\n- BLM Gunnison Field Office Stage 1 Fire Restrictions also remain in effect through Dec. 31, 2026, or until rescinded, covering Gunnison, Hinsdale, Montrose, Ouray, Saguache and San Juan counties.\n- No active wildfires are currently reported in or near these counties.",
-  "lead": "Low fire danger continues across the Montrose high-elevation zone today, driven by cold temperatures, fresh snow, and strong winds rather than dry fuels.",
+  "overview": "**Fire danger is Low today across the Montrose High Elevation zone, driven by cold, snow-dusted air rather than any fuel dryness.**\n- Danger stays Low through the full week-ahead forecast (Dec 23–29), with ERC and BI holding near 20%/36%.\n- Winds are today's standout factor: gusts around 21 mph trip 1 of 7 local watchout thresholds, with NWS warning of gusts to 40 mph and bitter wind chills down to -30°F tonight.\n- A Cold Weather Advisory runs through 9 a.m. Thursday; no Red Flag Warning is posted.\n- No county or BLM Stage 1 fire restrictions are currently in effect in this area — Montrose, Delta, and Gunnison/Uncompahgre field offices lifted their restrictions this past fall after seasonal rains.\n- No wildfires are burning in or near these counties; national fire activity remains minimal, with only one small, nearly contained uncontained large fire reported nationwide, in Wyoming.",
+  "lead": "Fire danger is Low today across the Montrose High Elevation zone, driven by cold, snow-dusted air rather than any fuel dryness.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,9 +15,21 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
+      "name": "BLM Gunnison Field Office Implements Stage 1 Fire Restrictions",
+      "url": "https://www.blm.gov/announcement/blm-gunnison-field-office-implements-stage-1-fire-restrictions"
+    },
+    {
       "name": "Southwest District Fire Restrictions",
       "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district"
+    },
+    {
+      "name": "Blm",
+      "url": "https://www.blm.gov/sites/default/files/docs/2026-06/Fire%20Prevention%20Order%20UFO%20Stage%201_Draft_June_2026_signed.pdf"
+    },
+    {
+      "name": "Crews make progress on lightning-caused fires in Montrose County",
+      "url": "https://www.denver7.com/news/local-news/crews-make-progress-on-lightning-caused-fires-in-montrose-county"
     }
   ],
-  "generated": "Tuesday, December 22"
+  "generated": "Wednesday, December 23"
 }
