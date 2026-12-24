@@ -1,6 +1,6 @@
 {
-  "overview": "**Fire danger is Low today across the Montrose High Elevation zone, driven by cold, snow-dusted air rather than any fuel dryness.**\n- Danger stays Low through the full week-ahead forecast (Dec 23–29), with ERC and BI holding near 20%/36%.\n- Winds are today's standout factor: gusts around 21 mph trip 1 of 7 local watchout thresholds, with NWS warning of gusts to 40 mph and bitter wind chills down to -30°F tonight.\n- A Cold Weather Advisory runs through 9 a.m. Thursday; no Red Flag Warning is posted.\n- No county or BLM Stage 1 fire restrictions are currently in effect in this area — Montrose, Delta, and Gunnison/Uncompahgre field offices lifted their restrictions this past fall after seasonal rains.\n- No wildfires are burning in or near these counties; national fire activity remains minimal, with only one small, nearly contained uncontained large fire reported nationwide, in Wyoming.",
-  "lead": "Fire danger is Low today across the Montrose High Elevation zone, driven by cold, snow-dusted air rather than any fuel dryness.",
+  "overview": "**Low fire danger continues today, driven by cool temps, light fuels, and no meaningful dryness signal.**\n- The 7-day outlook holds steady at Low through December 30, with ERC easing slightly from 33% to 29%.\n- Winds ease from 15 mph WNW today to single digits by midweek, with a brief gust-prone breeze (up to 25 mph) expected Christmas Day as temps rise into the mid-30s.\n- No Red Flag Warning or watchout concerns — 0 of 7 local thresholds are active, and NWS reports no alerts for the area.\n- Stage 1 fire restrictions remain in effect on BLM Uncompahgre and Gunnison Field Office lands and the Grand Mesa, Uncompahgre and Gunnison National Forests across Montrose, Delta, Ouray, San Miguel and Gunnison counties, set to remain through Dec. 31, 2026, or until rescinded.\n- No active wildfires are currently burning in or near this area's counties.",
+  "lead": "Low fire danger continues today, driven by cool temps, light fuels, and no meaningful dryness signal.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,21 +15,9 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
-      "name": "BLM Gunnison Field Office Implements Stage 1 Fire Restrictions",
-      "url": "https://www.blm.gov/announcement/blm-gunnison-field-office-implements-stage-1-fire-restrictions"
-    },
-    {
       "name": "Southwest District Fire Restrictions",
       "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district"
-    },
-    {
-      "name": "Blm",
-      "url": "https://www.blm.gov/sites/default/files/docs/2026-06/Fire%20Prevention%20Order%20UFO%20Stage%201_Draft_June_2026_signed.pdf"
-    },
-    {
-      "name": "Crews make progress on lightning-caused fires in Montrose County",
-      "url": "https://www.denver7.com/news/local-news/crews-make-progress-on-lightning-caused-fires-in-montrose-county"
     }
   ],
-  "generated": "Wednesday, December 23"
+  "generated": "Thursday, December 24"
 }

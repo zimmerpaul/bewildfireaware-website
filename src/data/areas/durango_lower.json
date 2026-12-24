@@ -2,10 +2,10 @@
   "slug": "durango_lower",
   "name": "Durango (Lower)",
   "dispatchTitle": "Durango Interagency Dispatch Area",
-  "dateLabel": "Wednesday, December 23",
+  "dateLabel": "Thursday, December 24",
   "areaTitle": "DRC Lower",
   "danger": "Low",
-  "lastUpdated": "12/23/2026 2:53:50",
+  "lastUpdated": "12/24/2026 2:53:48",
   "observations": [
     {
       "label": "ERC %",
@@ -15,19 +15,19 @@
     },
     {
       "label": "BI %",
-      "value": "86%",
+      "value": "45%",
       "limit": "> 90%",
       "triggered": false
     },
     {
       "label": "Winds",
-      "value": "20",
+      "value": "11",
       "limit": "> 11",
-      "triggered": true
+      "triggered": false
     },
     {
       "label": "Direction",
-      "value": "WSW"
+      "value": "SW"
     },
     {
       "label": "24hr Rain",
@@ -35,25 +35,25 @@
     },
     {
       "label": "Max Temp",
-      "value": "22",
+      "value": "31",
       "limit": "> 89",
       "triggered": false
     },
     {
       "label": "Min Rh %",
-      "value": "26",
+      "value": "27",
       "limit": "< 9",
       "triggered": false
     },
     {
       "label": "1000hr Fuels",
-      "value": "26",
+      "value": "19",
       "limit": "< 9",
       "triggered": false
     },
     {
       "label": "Max Rh",
-      "value": "52",
+      "value": "49",
       "limit": "< 30",
       "triggered": false
     }
@@ -62,13 +62,13 @@
   "forecast": {
     "title": "Lower FDRA Extended Forecast",
     "dates": [
-      "23-Dec",
       "24-Dec",
       "25-Dec",
       "26-Dec",
       "27-Dec",
       "28-Dec",
-      "29-Dec"
+      "29-Dec",
+      "30-Dec"
     ],
     "rows": [
       {
@@ -87,12 +87,12 @@
         "label": "ERC-Y Percentile",
         "values": [
           "32%",
-          "33%",
+          "35%",
           "33%",
           "26%",
-          "26%",
-          "37%",
-          "37%"
+          "27%",
+          "35%",
+          "32%"
         ],
         "hits": [
           false,
@@ -107,13 +107,13 @@
       {
         "label": "BI-Y Percentile",
         "values": [
-          "86%",
-          "47%",
-          "30%",
-          "25%",
-          "25%",
-          "41%",
-          "57%"
+          "45%",
+          "36%",
+          "33%",
+          "32%",
+          "28%",
+          "52%",
+          "30%"
         ],
         "hits": [
           false,
@@ -128,13 +128,13 @@
       {
         "label": "Temperature",
         "values": [
-          "22",
-          "30",
+          "31",
+          "37",
+          "38",
+          "37",
           "36",
-          "35",
           "36",
-          "34",
-          "36"
+          "37"
         ],
         "hits": [
           false,
@@ -149,13 +149,13 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "26",
           "27",
           "26",
-          "31",
+          "28",
+          "27",
+          "23",
           "26",
-          "26",
-          "28"
+          "40"
         ],
         "hits": [
           false,
@@ -170,17 +170,17 @@
       {
         "label": "Winds",
         "values": [
-          "20",
-          "12",
+          "11",
           "7",
-          "7",
-          "8",
           "9",
-          "10"
+          "11",
+          "11",
+          "10",
+          "6"
         ],
         "hits": [
-          true,
-          true,
+          false,
+          false,
           false,
           false,
           false,
@@ -191,13 +191,13 @@
       {
         "label": "Wind Direction",
         "values": [
-          "WSW",
-          "NW",
-          "SE",
-          "ESE",
+          "SW",
           "SSE",
+          "SW",
+          "SW",
+          "NE",
           "SE",
-          "ESE"
+          "ENE"
         ]
       },
       {
@@ -208,20 +208,20 @@
           "0.00",
           "0.00",
           "0.00",
-          "0.00",
-          "0.01"
+          "0.01",
+          "0.00"
         ]
       },
       {
         "label": "1000hr Fuels",
         "values": [
-          "26",
-          "25",
-          "25",
-          "25",
-          "24",
-          "24",
-          "24"
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19",
+          "19"
         ],
         "hits": [
           false,
@@ -236,13 +236,13 @@
       {
         "label": "Max Rh",
         "values": [
-          "56",
-          "54",
-          "58",
-          "52",
+          "65",
+          "62",
+          "59",
           "49",
-          "50",
-          "59"
+          "48",
+          "51",
+          "60"
         ],
         "hits": [
           false,
@@ -257,32 +257,32 @@
       {
         "label": "ERC-X (Actual Number 1-106)",
         "values": [
-          "42",
-          "45",
           "44",
-          "32",
-          "33",
           "48",
-          "48"
+          "45",
+          "33",
+          "34",
+          "47",
+          "43"
         ]
       },
       {
         "label": "BI-X  (Actual Number 1-285)",
         "values": [
-          "165",
-          "109",
-          "79",
-          "61",
-          "65",
-          "100",
-          "120"
+          "106",
+          "91",
+          "85",
+          "81",
+          "70",
+          "115",
+          "80"
         ]
       }
     ]
   },
   "fuelModel": "Fuel Model - X",
   "watchout": {
-    "met": 1,
+    "met": 0,
     "total": 7,
     "isWatchout": false
   },
@@ -3150,23 +3150,23 @@
         ],
         [
           348,
-          42
+          49
         ],
         [
           349,
-          55
+          58
         ],
         [
           350,
-          60
+          62
         ],
         [
           351,
-          60
+          61
         ],
         [
           352,
-          58
+          59
         ],
         [
           353,
@@ -3179,24 +3179,28 @@
         [
           355,
           33
+        ],
+        [
+          356,
+          40
+        ],
+        [
+          357,
+          36
         ]
       ],
       "forecasted": [
         [
-          356,
-          42
-        ],
-        [
           357,
-          45
-        ],
-        [
-          358,
           44
         ],
         [
+          358,
+          48
+        ],
+        [
           359,
-          32
+          45
         ],
         [
           360,
@@ -3204,15 +3208,19 @@
         ],
         [
           361,
-          48
+          34
         ],
         [
           362,
-          48
+          47
         ],
         [
           363,
-          21
+          43
+        ],
+        [
+          364,
+          41
         ]
       ]
     },
