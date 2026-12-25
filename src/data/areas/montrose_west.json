@@ -2,10 +2,10 @@
   "slug": "montrose_west",
   "name": "Montrose (West)",
   "dispatchTitle": "Montrose Interagency Dispatch Area",
-  "dateLabel": "Thursday, December 24",
+  "dateLabel": "Friday, December 25",
   "areaTitle": "Montrose - West",
   "danger": "Low",
-  "lastUpdated": "12/24/2026 03:11",
+  "lastUpdated": "12/25/2026 03:12",
   "restrictions": {
     "text": "Fire restrictions in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -25,7 +25,7 @@
     },
     {
       "label": "Winds",
-      "value": "7",
+      "value": "9",
       "limit": "> 15",
       "triggered": false
     },
@@ -39,13 +39,13 @@
     },
     {
       "label": "Max Temp",
-      "value": "34",
+      "value": "41",
       "limit": "> 85",
       "triggered": false
     },
     {
       "label": "Min Rh",
-      "value": "27",
+      "value": "26",
       "limit": "< 20",
       "triggered": false
     },
@@ -57,7 +57,7 @@
     },
     {
       "label": "Max Rh",
-      "value": "69",
+      "value": "65",
       "limit": "< 55",
       "triggered": false
     }
@@ -66,13 +66,13 @@
   "forecast": {
     "title": "West FDRA Extended Forecast",
     "dates": [
-      "24-Dec",
       "25-Dec",
       "26-Dec",
       "27-Dec",
       "28-Dec",
       "29-Dec",
-      "30-Dec"
+      "30-Dec",
+      "31-Dec"
     ],
     "rows": [
       {
@@ -91,12 +91,12 @@
         "label": "ERC-Y Percentile",
         "values": [
           "20%",
-          "20%",
-          "20%",
+          "27%",
+          "24%",
           "20%",
           "18%",
-          "18%",
-          "17%"
+          "17%",
+          "15%"
         ],
         "hits": [
           false,
@@ -112,12 +112,12 @@
         "label": "BI-Y Percentile",
         "values": [
           "14%",
+          "21%",
+          "21%",
           "14%",
           "14%",
-          "14%",
-          "14%",
-          "14%",
-          "13%"
+          "13%",
+          "12%"
         ],
         "hits": [
           false,
@@ -132,13 +132,13 @@
       {
         "label": "Temperature",
         "values": [
-          "34",
-          "40",
-          "40",
-          "37",
-          "36",
+          "41",
+          "41",
+          "43",
           "38",
-          "40"
+          "41",
+          "41",
+          "44"
         ],
         "hits": [
           false,
@@ -153,13 +153,13 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "27",
+          "26",
+          "30",
+          "31",
           "29",
           "33",
-          "36",
-          "31",
-          "34",
-          "46"
+          "45",
+          "51"
         ],
         "hits": [
           false,
@@ -174,13 +174,13 @@
       {
         "label": "Winds",
         "values": [
+          "9",
+          "8",
+          "9",
+          "8",
+          "9",
           "7",
-          "7",
-          "8",
-          "8",
-          "8",
-          "8",
-          "7"
+          "9"
         ],
         "hits": [
           false,
@@ -196,11 +196,11 @@
         "label": "Wind Direction",
         "values": [
           "SSW",
-          "SW",
           "ENE",
-          "SW",
-          "NE",
+          "WNW",
+          "ENE",
           "S",
+          "SE",
           "SSE"
         ]
       },
@@ -223,7 +223,7 @@
           "15",
           "15",
           "15",
-          "15",
+          "16",
           "16",
           "16"
         ],
@@ -240,13 +240,13 @@
       {
         "label": "Max Relative Humidity",
         "values": [
-          "69",
-          "72",
-          "75",
-          "63",
-          "64",
-          "62",
-          "71"
+          "65",
+          "74",
+          "60",
+          "59",
+          "59",
+          "67",
+          "77"
         ],
         "hits": [
           false,
@@ -262,23 +262,23 @@
         "label": "ERC-Y (Actual Number 1-81)",
         "values": [
           "25",
-          "25",
+          "29",
+          "27",
           "24",
           "24",
-          "24",
-          "23",
-          "22"
+          "22",
+          "21"
         ]
       },
       {
         "label": "BI-Y  (Actual Number 1-66)",
         "values": [
           "12",
+          "18",
+          "18",
           "11",
-          "11",
-          "12",
-          "11",
-          "12",
+          "13",
+          "10",
           "10"
         ]
       }
@@ -3186,24 +3186,24 @@
         [
           356,
           27
+        ],
+        [
+          357,
+          28
         ]
       ],
       "forecasted": [
-        [
-          356,
-          25
-        ],
         [
           357,
           25
         ],
         [
           358,
-          24
+          29
         ],
         [
           359,
-          24
+          27
         ],
         [
           360,
@@ -3211,11 +3211,15 @@
         ],
         [
           361,
-          23
+          24
         ],
         [
           362,
           22
+        ],
+        [
+          363,
+          21
         ]
       ]
     },

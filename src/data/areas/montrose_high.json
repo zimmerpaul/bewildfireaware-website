@@ -2,10 +2,10 @@
   "slug": "montrose_high",
   "name": "Montrose (High Elevation)",
   "dispatchTitle": "Montrose Interagency Dispatch Area",
-  "dateLabel": "Thursday, December 24",
+  "dateLabel": "Friday, December 25",
   "areaTitle": "Montrose - High Elevation",
   "danger": "Low",
-  "lastUpdated": "12/24/2026 03:11",
+  "lastUpdated": "12/25/2026 03:11",
   "restrictions": {
     "text": "Fire restrictions in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -25,13 +25,13 @@
     },
     {
       "label": "Winds",
-      "value": "15",
+      "value": "9",
       "limit": "> 15",
       "triggered": false
     },
     {
       "label": "Wind Dir",
-      "value": "WNW"
+      "value": "W"
     },
     {
       "label": "24hr Rain",
@@ -39,13 +39,13 @@
     },
     {
       "label": "Max Temp",
-      "value": "24",
+      "value": "31",
       "limit": "> 86",
       "triggered": false
     },
     {
       "label": "Min Rh",
-      "value": "44",
+      "value": "38",
       "limit": "< 25",
       "triggered": false
     },
@@ -57,7 +57,7 @@
     },
     {
       "label": "Max Rh",
-      "value": "84",
+      "value": "92",
       "limit": "< 55",
       "triggered": false
     }
@@ -66,13 +66,13 @@
   "forecast": {
     "title": "High Elevation FDRA Extended Forecast",
     "dates": [
-      "24-Dec",
       "25-Dec",
       "26-Dec",
       "27-Dec",
       "28-Dec",
       "29-Dec",
-      "30-Dec"
+      "30-Dec",
+      "31-Dec"
     ],
     "rows": [
       {
@@ -132,13 +132,13 @@
       {
         "label": "Temperature",
         "values": [
-          "24",
           "31",
-          "26",
-          "26",
-          "23",
           "27",
-          "27"
+          "27",
+          "24",
+          "28",
+          "28",
+          "33"
         ],
         "hits": [
           false,
@@ -153,13 +153,13 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "44",
+          "38",
           "40",
-          "40",
-          "43",
-          "40",
+          "48",
           "39",
-          "53"
+          "41",
+          "56",
+          "58"
         ],
         "hits": [
           false,
@@ -174,18 +174,18 @@
       {
         "label": "Winds",
         "values": [
-          "15",
-          "7",
-          "8",
-          "13",
           "9",
-          "6",
+          "9",
+          "16",
+          "8",
+          "7",
+          "5",
           "5"
         ],
         "hits": [
           false,
           false,
-          false,
+          true,
           false,
           false,
           false,
@@ -195,13 +195,13 @@
       {
         "label": "Wind Direction",
         "values": [
-          "WNW",
-          "WSW",
-          "WNW",
-          "WNW",
           "W",
+          "W",
+          "WNW",
+          "SW",
           "S",
-          "WSW"
+          "WSW",
+          "SW"
         ]
       },
       {
@@ -221,7 +221,7 @@
         "values": [
           "21",
           "21",
-          "21",
+          "22",
           "22",
           "22",
           "22",
@@ -240,13 +240,13 @@
       {
         "label": "Max Rh",
         "values": [
-          "84",
+          "92",
           "85",
-          "83",
-          "68",
-          "74",
-          "64",
-          "79"
+          "69",
+          "70",
+          "62",
+          "73",
+          "84"
         ],
         "hits": [
           false,
@@ -267,7 +267,7 @@
           "3",
           "3",
           "3",
-          "3"
+          "2"
         ]
       },
       {
@@ -3243,20 +3243,20 @@
         [
           356,
           7
+        ],
+        [
+          357,
+          9
         ]
       ],
       "forecasted": [
-        [
-          357,
-          4
-        ],
         [
           358,
           4
         ],
         [
           359,
-          3
+          4
         ],
         [
           360,
@@ -3273,6 +3273,10 @@
         [
           363,
           3
+        ],
+        [
+          364,
+          2
         ]
       ]
     },
