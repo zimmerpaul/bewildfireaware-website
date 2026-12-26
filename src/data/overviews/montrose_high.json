@@ -1,6 +1,6 @@
 {
-  "overview": "**Fire danger is Low today, held down by cold temperatures, snow showers, and consistently low fuel indices (ERC 33%, BI 36%).**\n\n- Danger stays Low through Dec 31, with ERC easing from 33% today to 29% by New Year's Eve.\n- Key driver: a cold, unsettled pattern brings a chance of snow showers tonight and highs only in the upper 20s to low 30s through next week.\n- No Red Flag Warning is active, and 0 of 7 local watchout thresholds are currently met.\n- Stage 1 Fire Restrictions remain in effect on BLM Uncompahgre Field Office lands (Montrose, Delta, Mesa, Gunnison, Ouray, San Miguel counties) through December 31, and U.S. Forest Service Stage 1 restrictions on the Grand Mesa, Uncompahgre & Gunnison National Forests run through December 31, 2026; note Ouray County has separately rescinded its county-level restrictions for unincorporated areas.\n- No active wildfires are reported in or near this area's counties in today's national situation report.",
-  "lead": "Fire danger is Low today, held down by cold temperatures, snow showers, and consistently low fuel indices (ERC 33%, BI 36%).",
+  "overview": "**Low fire danger continues across the Montrose high-elevation area, with dry fuels offset by cool temperatures and light winds.**\n- Danger stays Low through December 31, with ERC easing slightly from 33% to 29% over the week.\n- A weak storm brings scattered humidity recovery, but winds stay light (5–13 mph) and no precipitation is expected after today's trace.\n- No Red Flag Warning is in effect; 0 of 7 local watchout thresholds are met today.\n- No fire restrictions are active in Montrose, Delta, Ouray, San Miguel, Gunnison, or Mesa counties — BLM and GMUG National Forest Stage 1 restrictions were rescinded in September 2026, leaving only standard year-round fire rules in place.\n- No active wildfires are burning in or near this area; the lone uncontained incident in today's national situation report (Foot Creek, Wyoming) is far outside these counties.",
+  "lead": "Low fire danger continues across the Montrose high-elevation area, with dry fuels offset by cool temperatures and light winds.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,17 +15,21 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
+      "name": "BLM Gunnison Field Office Implements Stage 1 Fire Restrictions",
+      "url": "https://www.blm.gov/announcement/blm-gunnison-field-office-implements-stage-1-fire-restrictions"
+    },
+    {
+      "name": "Blm",
+      "url": "https://www.blm.gov/sites/default/files/docs/2026-06/Fire%20Prevention%20Order%20UFO%20Stage%201_Draft_June_2026_signed.pdf"
+    },
+    {
       "name": "Southwest District Fire Restrictions",
       "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district"
     },
     {
-      "name": "US FOREST SERVIC -EGRAND MESA, UNCOMPAHGRE & GUNNISON NATIONAL FORESTS STAGE 1 FIRE PROHIBITIONS - West Slope Fire Info",
-      "url": "https://westslopefireinfo.com/forest-service/us-forest-servic-egrand-mesa-uncompahgre-gunnison-national-forests-stage-1-fire-prohibitions/"
-    },
-    {
-      "name": "Sheriff Rescinds Fire Restrictions • Ouray County, CO",
-      "url": "https://ouraycountyco.gov/m/newsflash/home/detail/963"
+      "name": "News Paradox Trail Fire Update 06-12-2026",
+      "url": "https://inciweb-stg.wildfire.gov/node/328020"
     }
   ],
-  "generated": "Friday, December 25"
+  "generated": "Saturday, December 26"
 }
