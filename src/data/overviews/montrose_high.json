@@ -1,6 +1,6 @@
 {
-  "overview": "**Low fire danger continues across the Montrose high-elevation area, with dry fuels offset by cool temperatures and light winds.**\n- Danger stays Low through December 31, with ERC easing slightly from 33% to 29% over the week.\n- A weak storm brings scattered humidity recovery, but winds stay light (5–13 mph) and no precipitation is expected after today's trace.\n- No Red Flag Warning is in effect; 0 of 7 local watchout thresholds are met today.\n- No fire restrictions are active in Montrose, Delta, Ouray, San Miguel, Gunnison, or Mesa counties — BLM and GMUG National Forest Stage 1 restrictions were rescinded in September 2026, leaving only standard year-round fire rules in place.\n- No active wildfires are burning in or near this area; the lone uncontained incident in today's national situation report (Foot Creek, Wyoming) is far outside these counties.",
-  "lead": "Low fire danger continues across the Montrose high-elevation area, with dry fuels offset by cool temperatures and light winds.",
+  "overview": "**Low fire danger today, with dry fuels and stable live-fuel moisture the main story rather than wind or heat.**\n- Danger holds at Low all week (ERC in the low-30s%, BI mid-30s%) through Dec 31, with no new data posted beyond New Year's.\n- Winds stay light (5-9 mph), shifting from WNW today to southerly by midweek, keeping fire spread potential minimal.\n- No watchout conditions are active — 0 of 7 local thresholds met — and no Red Flag Warning or NWS alerts are in effect for the area.\n- BLM's Uncompahgre and Gunnison field offices remain under Stage 1 fire restrictions, in effect through Dec. 31, 2026 or until rescinded, covering Montrose, Delta, Ouray, San Miguel, Gunnison, Hinsdale and San Juan counties.\n- No active wildfires are burning in or near this fire danger area; the season's major fires, including the Gold Mountain Fire near Ouray, were declared contained before winter set in.",
+  "lead": "Low fire danger today, with dry fuels and stable live-fuel moisture the main story rather than wind or heat.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,21 +15,9 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
-      "name": "BLM Gunnison Field Office Implements Stage 1 Fire Restrictions",
-      "url": "https://www.blm.gov/announcement/blm-gunnison-field-office-implements-stage-1-fire-restrictions"
-    },
-    {
-      "name": "Blm",
-      "url": "https://www.blm.gov/sites/default/files/docs/2026-06/Fire%20Prevention%20Order%20UFO%20Stage%201_Draft_June_2026_signed.pdf"
-    },
-    {
       "name": "Southwest District Fire Restrictions",
       "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district"
-    },
-    {
-      "name": "News Paradox Trail Fire Update 06-12-2026",
-      "url": "https://inciweb-stg.wildfire.gov/node/328020"
     }
   ],
-  "generated": "Saturday, December 26"
+  "generated": "Sunday, December 27"
 }
