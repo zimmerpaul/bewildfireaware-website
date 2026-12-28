@@ -1,6 +1,6 @@
 {
-  "overview": "**Low fire danger today, with dry fuels and stable live-fuel moisture the main story rather than wind or heat.**\n- Danger holds at Low all week (ERC in the low-30s%, BI mid-30s%) through Dec 31, with no new data posted beyond New Year's.\n- Winds stay light (5-9 mph), shifting from WNW today to southerly by midweek, keeping fire spread potential minimal.\n- No watchout conditions are active — 0 of 7 local thresholds met — and no Red Flag Warning or NWS alerts are in effect for the area.\n- BLM's Uncompahgre and Gunnison field offices remain under Stage 1 fire restrictions, in effect through Dec. 31, 2026 or until rescinded, covering Montrose, Delta, Ouray, San Miguel, Gunnison, Hinsdale and San Juan counties.\n- No active wildfires are burning in or near this fire danger area; the season's major fires, including the Gold Mountain Fire near Ouray, were declared contained before winter set in.",
-  "lead": "Low fire danger today, with dry fuels and stable live-fuel moisture the main story rather than wind or heat.",
+  "overview": "**Fire danger remains Low across the Montrose (High Elevation) area today, driven by cold temperatures, light winds, and stable winter fuels.**\n- Danger stays Low through the forecast period (Dec 28–31), with ERC near 29–31% and BI around 36%.\n- Cold, calm weather continues: highs in the low 30s, lows near 10, and winds only 5–7 mph out of the south/southwest, with no rain expected.\n- None of the 7 local watchout thresholds are met today, and no Red Flag Warning is in effect for this zone.\n- Stage 1 fire restrictions remain in effect on BLM-administered lands in Gunnison, Hinsdale, Montrose, Ouray, Saguache, and San Juan counties, and on Uncompahgre Field Office lands in Montrose, Delta, Mesa, Gunnison, Ouray and San Miguel counties, through December 31, 2026, unless rescinded.\n- No active wildfires are reported in or near this area's counties in the latest national situation report; conditions remain quiet.",
+  "lead": "Fire danger remains Low across the Montrose (High Elevation) area today, driven by cold temperatures, light winds, and stable winter fuels.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -17,7 +17,11 @@
     {
       "name": "Southwest District Fire Restrictions",
       "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district"
+    },
+    {
+      "name": "US FOREST SERVIC -EGRAND MESA, UNCOMPAHGRE & GUNNISON NATIONAL FORESTS STAGE 1 FIRE PROHIBITIONS - West Slope Fire Info",
+      "url": "https://westslopefireinfo.com/forest-service/us-forest-servic-egrand-mesa-uncompahgre-gunnison-national-forests-stage-1-fire-prohibitions/"
     }
   ],
-  "generated": "Sunday, December 27"
+  "generated": "Monday, December 28"
 }
