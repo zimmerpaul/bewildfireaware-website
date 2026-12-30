@@ -2,10 +2,10 @@
   "slug": "montrose_high",
   "name": "Montrose (High Elevation)",
   "dispatchTitle": "Montrose Interagency Dispatch Area",
-  "dateLabel": "Tuesday, December 29",
+  "dateLabel": "Wednesday, December 30",
   "areaTitle": "Montrose - High Elevation",
   "danger": "Low",
-  "lastUpdated": "12/29/2026 03:11",
+  "lastUpdated": "12/30/2026 03:11",
   "restrictions": {
     "text": "Fire restrictions in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -25,13 +25,13 @@
     },
     {
       "label": "Winds",
-      "value": "8",
+      "value": "9",
       "limit": "> 15",
       "triggered": false
     },
     {
       "label": "Wind Dir",
-      "value": "SSW"
+      "value": "W"
     },
     {
       "label": "24hr Rain",
@@ -39,13 +39,13 @@
     },
     {
       "label": "Max Temp",
-      "value": "31",
+      "value": "34",
       "limit": "> 86",
       "triggered": false
     },
     {
       "label": "Min Rh",
-      "value": "34",
+      "value": "50",
       "limit": "< 25",
       "triggered": false
     },
@@ -57,7 +57,7 @@
     },
     {
       "label": "Max Rh",
-      "value": "76",
+      "value": "86",
       "limit": "< 55",
       "triggered": false
     }
@@ -66,13 +66,13 @@
   "forecast": {
     "title": "High Elevation FDRA Extended Forecast",
     "dates": [
-      "29-Dec",
       "30-Dec",
       "31-Dec",
       "1-Jan",
       "2-Jan",
       "3-Jan",
-      "4-Jan"
+      "4-Jan",
+      "5-Jan"
     ],
     "rows": [
       {
@@ -80,7 +80,7 @@
         "values": [
           "Low",
           "Low",
-          "Low",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -92,7 +92,7 @@
         "values": [
           "31%",
           "31%",
-          "29%",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -113,7 +113,7 @@
         "values": [
           "36%",
           "36%",
-          "36%",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -132,9 +132,9 @@
       {
         "label": "Temperature",
         "values": [
-          "31",
-          "31",
+          "34",
           "36",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -153,9 +153,9 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "34",
-          "54",
-          "56",
+          "50",
+          "53",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -174,9 +174,9 @@
       {
         "label": "Winds",
         "values": [
-          "8",
           "9",
-          "8",
+          "9",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -195,9 +195,9 @@
       {
         "label": "Wind Direction",
         "values": [
-          "SSW",
-          "WNW",
+          "W",
           "SW",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -209,7 +209,7 @@
         "values": [
           "0.00",
           "0.00",
-          "0.00",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -221,7 +221,7 @@
         "values": [
           "22",
           "22",
-          "22",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -240,9 +240,9 @@
       {
         "label": "Max Rh",
         "values": [
-          "76",
           "86",
-          "88",
+          "87",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -263,7 +263,7 @@
         "values": [
           "3.8",
           "3",
-          "3",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -275,7 +275,7 @@
         "values": [
           "0",
           "0",
-          "0",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -3263,16 +3263,16 @@
         [
           361,
           9
+        ],
+        [
+          362,
+          9
         ]
       ],
       "forecasted": [
         [
-          362,
-          4
-        ],
-        [
           363,
-          3
+          4
         ],
         [
           364,

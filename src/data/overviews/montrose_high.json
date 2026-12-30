@@ -1,6 +1,6 @@
 {
-  "overview": "**Fire danger remains Low across the Montrose High Elevation area today, driven by cold temperatures, light winds, and rebounding humidity.**\n- Danger stays Low through year-end, with ERC easing slightly from 31% to 29% by Wednesday.\n- Light winds (8–9 mph) and a warm-up from 31°F today to 38°F Wednesday are the main weather drivers; no Red Flag Warning is in effect.\n- Watchout status: 0 of 7 local thresholds met, reflecting benign conditions.\n- Stage 1 Fire Restrictions remain in effect on BLM Uncompahgre and Gunnison Field Office lands through Dec. 31, 2026, or until rescinded, covering Montrose, Delta, Mesa, Gunnison, Ouray and San Miguel counties; GMUG National Forest lands carry the same Stage 1 status.\n- No active wildfires are burning in or near this area; the only uncontained large fire nationally is in Wyoming, far outside Colorado.",
-  "lead": "Fire danger remains Low across the Montrose High Elevation area today, driven by cold temperatures, light winds, and rebounding humidity.",
+  "overview": "**Low fire danger today, with cold, calm, and recent moisture keeping conditions quiet across the Montrose high-elevation zone.**\n- ERC is at 31% and BI at 36%, both well below thresholds that would raise concern.\n- None of the 7 local watchout thresholds are currently met, and the danger trend holds Low through Thursday before forecast data drops out.\n- Weather stays favorable: light winds, a high near 38°F today and 40°F Thursday, with no Red Flag Warning or other NWS alerts in effect.\n- Stage 2 fire restrictions have been lifted on BLM Uncompahgre Field Office lands, with Stage 1 restrictions remaining in effect through Dec. 31, 2026, or until rescinded.\n- Stage 1 restrictions likewise continue for the Tres Rios and Gunnison Field Offices through year-end, pending rescission.\n- No active wildfires are being reported in or near this area's counties at this time.",
+  "lead": "Low fire danger today, with cold, calm, and recent moisture keeping conditions quiet across the Montrose high-elevation zone.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -19,5 +19,5 @@
       "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district"
     }
   ],
-  "generated": "Tuesday, December 29"
+  "generated": "Wednesday, December 30"
 }

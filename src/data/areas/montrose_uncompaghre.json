@@ -2,10 +2,10 @@
   "slug": "montrose_uncompaghre",
   "name": "Montrose (Uncompaghre)",
   "dispatchTitle": "Montrose Interagency Dispatch Area",
-  "dateLabel": "Tuesday, December 29",
+  "dateLabel": "Wednesday, December 30",
   "areaTitle": "Montrose - Uncompahgre",
   "danger": "Low",
-  "lastUpdated": "12/29/2026 03:11",
+  "lastUpdated": "12/30/2026 03:11",
   "restrictions": {
     "text": "Fire restrictions in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -13,7 +13,7 @@
   "observations": [
     {
       "label": "ERC %",
-      "value": "37%",
+      "value": "38%",
       "limit": "> 90%",
       "triggered": false
     },
@@ -25,7 +25,7 @@
     },
     {
       "label": "Winds",
-      "value": "8",
+      "value": "7",
       "limit": "> 15",
       "triggered": false
     },
@@ -39,13 +39,13 @@
     },
     {
       "label": "Max Temp",
-      "value": "40",
+      "value": "41",
       "limit": "> 85",
       "triggered": false
     },
     {
       "label": "Min Rh",
-      "value": "26",
+      "value": "46",
       "limit": "< 20",
       "triggered": false
     },
@@ -57,7 +57,7 @@
     },
     {
       "label": "Max Rh",
-      "value": "60",
+      "value": "77",
       "limit": "< 55",
       "triggered": false
     }
@@ -66,13 +66,13 @@
   "forecast": {
     "title": "Uncompahgre FDRA Extended Forecast",
     "dates": [
-      "29-Dec",
       "30-Dec",
       "31-Dec",
       "1-Jan",
       "2-Jan",
       "3-Jan",
-      "4-Jan"
+      "4-Jan",
+      "5-Jan"
     ],
     "rows": [
       {
@@ -80,7 +80,7 @@
         "values": [
           "Low",
           "Low",
-          "Low",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -90,9 +90,9 @@
       {
         "label": "ERC-Y Percentile",
         "values": [
-          "37%",
           "38%",
           "37%",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -112,8 +112,8 @@
         "label": "BI-Y Percentile",
         "values": [
           "42%",
-          "42%",
-          "42%",
+          "40%",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -132,9 +132,9 @@
       {
         "label": "Temperature",
         "values": [
-          "40",
-          "39",
-          "43",
+          "41",
+          "42",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -153,9 +153,9 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "26",
-          "50",
-          "54",
+          "46",
+          "57",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -174,9 +174,9 @@
       {
         "label": "Winds",
         "values": [
-          "8",
           "7",
-          "9",
+          "7",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -197,7 +197,7 @@
         "values": [
           "SW",
           "SSW",
-          "SSW",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -209,7 +209,7 @@
         "values": [
           "0.00",
           "0.00",
-          "0.00",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -221,7 +221,7 @@
         "values": [
           "18",
           "18",
-          "18",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -240,9 +240,9 @@
       {
         "label": "Max Relative Humidity",
         "values": [
-          "60",
           "77",
-          "88",
+          "86",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -261,9 +261,9 @@
       {
         "label": "ERC-Y (Actual Number 1-72)",
         "values": [
-          "21",
+          "23",
           "22",
-          "22",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -273,9 +273,9 @@
       {
         "label": "BI-Y  (Actual Number 1-49)",
         "values": [
-          "16",
-          "16",
-          "16",
+          "17",
+          "15",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -3206,16 +3206,16 @@
         [
           361,
           23
+        ],
+        [
+          362,
+          22
         ]
       ],
       "forecasted": [
         [
-          362,
-          21
-        ],
-        [
           363,
-          22
+          23
         ],
         [
           364,
