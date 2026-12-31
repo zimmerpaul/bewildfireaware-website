@@ -2,26 +2,26 @@
   "slug": "durango_lower",
   "name": "Durango (Lower)",
   "dispatchTitle": "Durango Interagency Dispatch Area",
-  "dateLabel": "Wednesday, December 30",
+  "dateLabel": "Thursday, December 31",
   "areaTitle": "DRC Lower",
   "danger": "Low",
-  "lastUpdated": "12/30/2026 2:53:55",
+  "lastUpdated": "12/31/2026 2:53:49",
   "observations": [
     {
       "label": "ERC %",
-      "value": "35%",
+      "value": "33%",
       "limit": "> 90%",
       "triggered": false
     },
     {
       "label": "BI %",
-      "value": "37%",
+      "value": "43%",
       "limit": "> 90%",
       "triggered": false
     },
     {
       "label": "Winds",
-      "value": "7",
+      "value": "10",
       "limit": "> 11",
       "triggered": false
     },
@@ -35,13 +35,13 @@
     },
     {
       "label": "Max Temp",
-      "value": "43",
+      "value": "46",
       "limit": "> 89",
       "triggered": false
     },
     {
       "label": "Min Rh %",
-      "value": "38",
+      "value": "42",
       "limit": "< 9",
       "triggered": false
     },
@@ -53,7 +53,7 @@
     },
     {
       "label": "Max Rh",
-      "value": "88",
+      "value": "87",
       "limit": "< 30",
       "triggered": false
     }
@@ -62,13 +62,13 @@
   "forecast": {
     "title": "Lower FDRA Extended Forecast",
     "dates": [
-      "30-Dec",
       "31-Dec",
       "1-Jan",
       "2-Jan",
       "3-Jan",
       "4-Jan",
-      "5-Jan"
+      "5-Jan",
+      "6-Jan"
     ],
     "rows": [
       {
@@ -86,10 +86,10 @@
       {
         "label": "ERC-Y Percentile",
         "values": [
-          "35%",
-          "29%",
           "33%",
-          "29%",
+          "35%",
+          "31%",
+          "10%",
           "10%",
           "10%",
           "10%"
@@ -107,10 +107,10 @@
       {
         "label": "BI-Y Percentile",
         "values": [
-          "37%",
-          "33%",
-          "87%",
-          "87%",
+          "43%",
+          "84%",
+          "84%",
+          "9%",
           "9%",
           "9%",
           "9%"
@@ -128,13 +128,13 @@
       {
         "label": "Temperature",
         "values": [
-          "43",
-          "44",
+          "46",
           "50",
-          "39",
+          "40",
+          "32",
+          "32",
           "33",
-          "33",
-          "33"
+          "35"
         ],
         "hits": [
           false,
@@ -149,13 +149,13 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "38",
-          "48",
-          "37",
-          "49",
-          "68",
-          "65",
-          "55"
+          "42",
+          "35",
+          "44",
+          "61",
+          "60",
+          "53",
+          "48"
         ],
         "hits": [
           false,
@@ -170,20 +170,20 @@
       {
         "label": "Winds",
         "values": [
-          "7",
-          "8",
-          "19",
-          "20",
-          "13",
+          "10",
+          "18",
+          "21",
+          "14",
+          "6",
           "6",
           "5"
         ],
         "hits": [
           false,
+          true,
+          true,
+          true,
           false,
-          true,
-          true,
-          true,
           false,
           false
         ]
@@ -192,12 +192,12 @@
         "label": "Wind Direction",
         "values": [
           "SSE",
-          "SE",
           "ESE",
           "SE",
-          "W",
-          "E",
-          "SW"
+          "WSW",
+          "S",
+          "NNE",
+          "NNE"
         ]
       },
       {
@@ -205,9 +205,9 @@
         "values": [
           "0.00",
           "0.00",
+          "0.44",
+          "0.04",
           "0.00",
-          "0.49",
-          "0.02",
           "0.00",
           "0.00"
         ]
@@ -236,13 +236,13 @@
       {
         "label": "Max Rh",
         "values": [
-          "64",
           "76",
           "76",
-          "88",
           "90",
-          "81",
-          "79"
+          "87",
+          "78",
+          "73",
+          "69"
         ],
         "hits": [
           false,
@@ -257,10 +257,10 @@
       {
         "label": "ERC-X (Actual Number 1-106)",
         "values": [
-          "46",
-          "40",
-          "45",
-          "40",
+          "44",
+          "47",
+          "41",
+          "0",
           "0",
           "0",
           "0"
@@ -269,10 +269,10 @@
       {
         "label": "BI-X  (Actual Number 1-285)",
         "values": [
-          "94",
-          "86",
-          "166",
-          "165",
+          "105",
+          "161",
+          "161",
+          "0",
           "0",
           "0",
           "0"
@@ -3207,16 +3207,16 @@
         [
           362,
           63
+        ],
+        [
+          363,
+          52
         ]
       ],
       "forecasted": [
         [
-          363,
-          46
-        ],
-        [
           364,
-          40
+          44
         ]
       ]
     },

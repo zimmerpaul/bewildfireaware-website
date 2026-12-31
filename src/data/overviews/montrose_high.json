@@ -1,6 +1,6 @@
 {
-  "overview": "**Low fire danger today, with cold, calm, and recent moisture keeping conditions quiet across the Montrose high-elevation zone.**\n- ERC is at 31% and BI at 36%, both well below thresholds that would raise concern.\n- None of the 7 local watchout thresholds are currently met, and the danger trend holds Low through Thursday before forecast data drops out.\n- Weather stays favorable: light winds, a high near 38°F today and 40°F Thursday, with no Red Flag Warning or other NWS alerts in effect.\n- Stage 2 fire restrictions have been lifted on BLM Uncompahgre Field Office lands, with Stage 1 restrictions remaining in effect through Dec. 31, 2026, or until rescinded.\n- Stage 1 restrictions likewise continue for the Tres Rios and Gunnison Field Offices through year-end, pending rescission.\n- No active wildfires are being reported in or near this area's counties at this time.",
-  "lead": "Low fire danger today, with cold, calm, and recent moisture keeping conditions quiet across the Montrose high-elevation zone.",
+  "overview": "**Low fire danger today, driven by cold temperatures, damp fuels, and calm winds.**\n- No Red Flag Warning is in effect, and 0 of 7 local watchout thresholds are met.\n- Energy Release Component (31%) and Burning Index (36%) remain in the low-to-moderate range for this time of year.\n- Winds are light (7 mph, SW) with a high near 37°F today, easing slightly to a 15°F low tonight — no major fire-weather drivers expected.\n- New Year's Day brings similar mild, dry conditions with a high near 39°F and light southeast wind.\n- Stage 1 fire restrictions for the BLM Gunnison Field Office have been lifted; only standard year-round wildfire prevention rules remain in effect across the region's counties.\n- No active wildfires are being reported in or near the Montrose High Elevation area; winter conditions continue to keep fire activity minimal regionwide.",
+  "lead": "Low fire danger today, driven by cold temperatures, damp fuels, and calm winds.",
   "sources": [
     {
       "name": "FEMS / NFDRS via BeWildfireAware",
@@ -15,9 +15,9 @@
       "url": "https://www.nifc.gov/nicc-files/sitreprt.pdf"
     },
     {
-      "name": "Southwest District Fire Restrictions",
-      "url": "https://www.blm.gov/programs/public-safety-and-fire/fire-and-aviation/regional-information/colorado/southwest-district"
+      "name": "Programs: Public Safety and Fire: Fire and Aviation: Regional Information: Colorado: Fire Restrictions",
+      "url": "https://www.blm.gov/programs/fire/regional-info/colorado/fire-restrictions"
     }
   ],
-  "generated": "Wednesday, December 30"
+  "generated": "Thursday, December 31"
 }

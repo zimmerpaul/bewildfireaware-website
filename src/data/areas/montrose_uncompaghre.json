@@ -2,10 +2,10 @@
   "slug": "montrose_uncompaghre",
   "name": "Montrose (Uncompaghre)",
   "dispatchTitle": "Montrose Interagency Dispatch Area",
-  "dateLabel": "Wednesday, December 30",
+  "dateLabel": "Thursday, December 31",
   "areaTitle": "Montrose - Uncompahgre",
   "danger": "Low",
-  "lastUpdated": "12/30/2026 03:11",
+  "lastUpdated": "12/31/2026 03:11",
   "restrictions": {
     "text": "Fire restrictions in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -31,7 +31,7 @@
     },
     {
       "label": "Wind Dir",
-      "value": "SW"
+      "value": "SSW"
     },
     {
       "label": "24hr Rain",
@@ -39,13 +39,13 @@
     },
     {
       "label": "Max Temp",
-      "value": "41",
+      "value": "43",
       "limit": "> 85",
       "triggered": false
     },
     {
       "label": "Min Rh",
-      "value": "46",
+      "value": "50",
       "limit": "< 20",
       "triggered": false
     },
@@ -57,7 +57,7 @@
     },
     {
       "label": "Max Rh",
-      "value": "77",
+      "value": "84",
       "limit": "< 55",
       "triggered": false
     }
@@ -66,20 +66,20 @@
   "forecast": {
     "title": "Uncompahgre FDRA Extended Forecast",
     "dates": [
-      "30-Dec",
       "31-Dec",
       "1-Jan",
       "2-Jan",
       "3-Jan",
       "4-Jan",
-      "5-Jan"
+      "5-Jan",
+      "6-Jan"
     ],
     "rows": [
       {
         "label": "Adjective Fire Danger",
         "values": [
           "Low",
-          "Low",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -91,7 +91,7 @@
         "label": "ERC-Y Percentile",
         "values": [
           "38%",
-          "37%",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -112,7 +112,7 @@
         "label": "BI-Y Percentile",
         "values": [
           "42%",
-          "40%",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -132,8 +132,8 @@
       {
         "label": "Temperature",
         "values": [
-          "41",
-          "42",
+          "43",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -153,8 +153,8 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "46",
-          "57",
+          "50",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -175,7 +175,7 @@
         "label": "Winds",
         "values": [
           "7",
-          "7",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -195,8 +195,8 @@
       {
         "label": "Wind Direction",
         "values": [
-          "SW",
           "SSW",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -208,7 +208,7 @@
         "label": "Precipitation 24hr rain",
         "values": [
           "0.00",
-          "0.00",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -220,7 +220,7 @@
         "label": "1000-Hour Fuels",
         "values": [
           "18",
-          "18",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -240,8 +240,8 @@
       {
         "label": "Max Relative Humidity",
         "values": [
-          "77",
-          "86",
+          "84",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -262,7 +262,7 @@
         "label": "ERC-Y (Actual Number 1-72)",
         "values": [
           "23",
-          "22",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -274,7 +274,7 @@
         "label": "BI-Y  (Actual Number 1-49)",
         "values": [
           "17",
-          "15",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -3210,16 +3210,16 @@
         [
           362,
           22
+        ],
+        [
+          363,
+          23
         ]
       ],
       "forecasted": [
         [
-          363,
-          23
-        ],
-        [
           364,
-          22
+          23
         ]
       ]
     },

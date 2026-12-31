@@ -2,10 +2,10 @@
   "slug": "montrose_west",
   "name": "Montrose (West)",
   "dispatchTitle": "Montrose Interagency Dispatch Area",
-  "dateLabel": "Wednesday, December 30",
+  "dateLabel": "Thursday, December 31",
   "areaTitle": "Montrose - West",
   "danger": "Low",
-  "lastUpdated": "12/30/2026 03:11",
+  "lastUpdated": "12/31/2026 03:12",
   "restrictions": {
     "text": "Fire restrictions in place, for up to date info:",
     "url": "https://westslopefireinfo.com/"
@@ -19,13 +19,13 @@
     },
     {
       "label": "BI %",
-      "value": "29%",
+      "value": "32%",
       "limit": "> 90%",
       "triggered": false
     },
     {
       "label": "Winds",
-      "value": "9",
+      "value": "11",
       "limit": "> 15",
       "triggered": false
     },
@@ -39,13 +39,13 @@
     },
     {
       "label": "Max Temp",
-      "value": "47",
+      "value": "51",
       "limit": "> 85",
       "triggered": false
     },
     {
       "label": "Min Rh",
-      "value": "39",
+      "value": "40",
       "limit": "< 20",
       "triggered": false
     },
@@ -57,7 +57,7 @@
     },
     {
       "label": "Max Rh",
-      "value": "69",
+      "value": "80",
       "limit": "< 55",
       "triggered": false
     }
@@ -66,20 +66,20 @@
   "forecast": {
     "title": "West FDRA Extended Forecast",
     "dates": [
-      "30-Dec",
       "31-Dec",
       "1-Jan",
       "2-Jan",
       "3-Jan",
       "4-Jan",
-      "5-Jan"
+      "5-Jan",
+      "6-Jan"
     ],
     "rows": [
       {
         "label": "Adjective Fire Danger",
         "values": [
           "Low",
-          "Low",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -91,7 +91,7 @@
         "label": "ERC-Y Percentile",
         "values": [
           "30%",
-          "28%",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -111,8 +111,8 @@
       {
         "label": "BI-Y Percentile",
         "values": [
-          "29%",
-          "27%",
+          "32%",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -132,8 +132,8 @@
       {
         "label": "Temperature",
         "values": [
-          "47",
-          "49",
+          "51",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -153,8 +153,8 @@
       {
         "label": "Relative Humidity",
         "values": [
-          "39",
-          "49",
+          "40",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -174,8 +174,8 @@
       {
         "label": "Winds",
         "values": [
-          "9",
-          "9",
+          "11",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -196,7 +196,7 @@
         "label": "Wind Direction",
         "values": [
           "SSW",
-          "SSW",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -208,7 +208,7 @@
         "label": "Precipitation 24hr rain",
         "values": [
           "0.00",
-          "0.00",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -220,7 +220,7 @@
         "label": "1000-Hour Fuels",
         "values": [
           "15",
-          "15",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -240,8 +240,8 @@
       {
         "label": "Max Relative Humidity",
         "values": [
-          "69",
           "80",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -262,7 +262,7 @@
         "label": "ERC-Y (Actual Number 1-81)",
         "values": [
           "32",
-          "30",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -273,8 +273,8 @@
       {
         "label": "BI-Y  (Actual Number 1-66)",
         "values": [
-          "22",
-          "20",
+          "23",
+          "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
           "#DIV/0!",
@@ -3210,16 +3210,16 @@
         [
           362,
           34
+        ],
+        [
+          363,
+          33
         ]
       ],
       "forecasted": [
         [
-          362,
-          32
-        ],
-        [
           363,
-          30
+          32
         ]
       ]
     },
